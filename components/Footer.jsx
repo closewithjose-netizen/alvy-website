@@ -85,7 +85,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 text-xs text-cream/40">
-          © {new Date().getFullYear()} Alvy Color Changes LLC · All rights reserved
+          © {new Date().getFullYear()} Alvy Color Changes LLC · All rights reserved ·{' '}
+          <a href="/privacy" className="hover:text-brand underline-offset-2 hover:underline">Privacy Policy</a>
         </div>
       </div>
     </footer>

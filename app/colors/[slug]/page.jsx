@@ -4,7 +4,7 @@ import Footer from '../../../components/Footer';
 import LeadForm from '../../../components/LeadForm';
 import { colors, getColor, INSTAGRAM_URL } from '../../../lib/colors';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export function generateStaticParams() {
   return colors.map((c) => ({ slug: c.slug }));

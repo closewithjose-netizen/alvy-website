@@ -1,4 +1,4 @@
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export default function robots() {
   return {

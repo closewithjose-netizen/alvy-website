@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Footer from '../../components/Footer';
 import { servicePages, getServicePage } from '../../lib/servicePages';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export const dynamicParams = false;
 

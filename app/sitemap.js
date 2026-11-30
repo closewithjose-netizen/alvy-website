@@ -2,7 +2,7 @@ import { posts } from '../lib/posts';
 import { servicePages } from '../lib/servicePages';
 import { colors } from '../lib/colors';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export default function sitemap() {
   const blogEntries = posts.map((post) => ({
@@ -44,6 +44,12 @@ export default function sitemap() {
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.8
+    },
+    {
+      url: `${SITE_URL}/privacy`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.2
     },
     ...serviceEntries,
     ...colorEntries,

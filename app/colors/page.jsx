@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Footer from '../../components/Footer';
 import { colors } from '../../lib/colors';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export const metadata = {
   title: 'Hue Roads: The Hampton Roads Color Report | Alvarez Painters',

@@ -1,6 +1,6 @@
 import './globals.css';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),

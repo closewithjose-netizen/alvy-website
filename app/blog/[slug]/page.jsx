@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Footer from '../../../components/Footer';
 import { posts, getPost } from '../../../lib/posts';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));

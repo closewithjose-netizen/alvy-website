@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Footer from '../../components/Footer';
 import { posts } from '../../lib/posts';
 
-const SITE_URL = 'https://alvarezpainters.com';
+const SITE_URL = 'https://www.alvarezpainters.com';
 
 export const metadata = {
   title: 'Painting Advice from the Field | Alvarez Painters Blog',
