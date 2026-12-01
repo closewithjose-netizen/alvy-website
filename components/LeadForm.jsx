@@ -141,6 +141,16 @@ export default function LeadForm() {
       });
       if (!r.ok) throw new Error(`status ${r.status}`);
       setSubmitted(true);
+      // Conversion tracking: GA4 event + full page load of /thank-you
+      // (the Google Ads "Submit lead form" conversion fires on that URL).
+      try {
+        if (typeof window !== 'undefined' && window.gtag) {
+          window.gtag('event', 'generate_lead', { lead_lane: lead.lane || 'commercial' });
+        }
+      } catch (e) {}
+      setTimeout(() => {
+        window.location.href = '/thank-you';
+      }, 400);
     } catch (err) {
       setError("Couldn't send that. Try again, or call (757) 719-6269.");
     } finally {

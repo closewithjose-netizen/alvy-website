@@ -1,4 +1,9 @@
 import './globals.css';
+import Script from 'next/script';
+import GoogleTagEvents from '../components/GoogleTagEvents';
+
+const GOOGLE_ADS_ID = 'AW-11356586694';
+const GA4_ID = 'G-HR9MP6ENEP';
 
 const SITE_URL = 'https://www.alvarezpainters.com';
 
@@ -186,7 +191,22 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('js', new Date());
+gtag('config', '${GOOGLE_ADS_ID}');
+gtag('config', '${GA4_ID}');`}
+        </Script>
+        <GoogleTagEvents />
+      </body>
     </html>
   );
 }
