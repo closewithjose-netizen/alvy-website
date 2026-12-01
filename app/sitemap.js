@@ -46,6 +46,12 @@ export default function sitemap() {
       priority: 0.8
     },
     {
+      url: `${SITE_URL}/move-in-painting`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9
+    },
+    {
       url: `${SITE_URL}/privacy`,
       lastModified: new Date(),
       changeFrequency: 'yearly',

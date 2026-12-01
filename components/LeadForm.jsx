@@ -37,6 +37,7 @@ const COMMERCIAL_TYPES = [
 ];
 
 const RESIDENTIAL_SCOPES = [
+  'Move-in paint (before furniture)',
   'Full interior',
   'Full exterior',
   'Both interior + exterior',
@@ -44,11 +45,11 @@ const RESIDENTIAL_SCOPES = [
   '3,000+ sq ft home'
 ];
 
-export default function LeadForm() {
+export default function LeadForm({ defaultLane = 'commercial', embedded = false, source = '' } = {}) {
   const [topics, setTopics] = useState(DEFAULT_TOPICS);
   const [topicIndex, setTopicIndex] = useState(0);
   const [topicPhase, setTopicPhase] = useState('in');
-  const [lane, setLane] = useState('commercial');
+  const [lane, setLane] = useState(defaultLane);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState(null);
@@ -124,7 +125,7 @@ export default function LeadForm() {
           contact: `${form.email.trim()} · ${form.phone.trim()}`,
           project: `Residential — ${form.scope}`,
           service_area: form.address.trim(),
-          summary: `Residential ${form.scope.toLowerCase()}. Timeline: ${form.timeline}.`,
+          summary: `Residential ${form.scope.toLowerCase()}. Timeline: ${form.timeline}.${source ? ` Source: ${source}.` : ''}`,
           lane: 'residential',
           email: form.email.trim(),
           phone: form.phone.trim(),
@@ -170,7 +171,7 @@ export default function LeadForm() {
 
   return (
     <div className="w-full max-w-2xl mx-auto lg:mx-0 animate-fade-up">
-      <div className="text-center lg:text-left">
+      {!embedded && (<div className="text-center lg:text-left">
         <h1 className="font-display text-5xl sm:text-7xl font-semibold tracking-tight leading-none">Free <span className="text-sage">estimate</span>.</h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-snug">
           Get a real number for{' '}
@@ -184,7 +185,7 @@ export default function LeadForm() {
             <span className="absolute left-0 right-0 -bottom-1 h-[2px] rounded-full shimmer-underline" />
           </span>
         </p>
-      </div>
+      </div>)}
 
       <form onSubmit={submit} className="mt-8 bg-white rounded-3xl shadow-xl shadow-ink/10 border border-ink/5 p-6 sm:p-8">
         <div className="flex items-center justify-center gap-1 mb-6 bg-ink/5 rounded-full p-1 w-full sm:w-auto sm:mx-auto sm:max-w-sm">
