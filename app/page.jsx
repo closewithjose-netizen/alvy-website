@@ -43,9 +43,9 @@ export default function HomePage() {
             <LeadForm />
             <div className="relative hidden lg:block">
               <img
-                src="/work/color/exterior-cracked-pepper.jpg"
-                alt="Alvarez Painters exterior job with siding shown in Cracked Pepper and white trim"
-                className="w-full aspect-[4/5] object-cover rounded-[2rem] shadow-2xl shadow-ink/25"
+                src="/work/hotel-commercial.jpg"
+                alt="Hotel exterior repainted by Alvarez Painters"
+                className="w-full aspect-square object-cover rounded-[2rem] shadow-2xl shadow-ink/25"
               />
               <div className="absolute -left-8 bottom-10 bg-white rounded-2xl shadow-xl shadow-ink/15 px-5 py-4">
                 <div className="flex items-center gap-1 text-sage" aria-hidden>
@@ -55,13 +55,13 @@ export default function HomePage() {
                 <div className="text-xs text-ink/50">25+ reviews · 3-year warranty</div>
               </div>
               <div className="absolute -top-4 -right-4 rounded-full bg-sage text-white text-xs uppercase tracking-wider px-4 py-2 shadow-lg">
-                Our jobs, not stock photos
+                Commercial · Hotel exterior
               </div>
             </div>
             <div className="lg:hidden -mx-4">
               <img
-                src="/work/color/exterior-cracked-pepper.jpg"
-                alt="Alvarez Painters exterior job with siding shown in Cracked Pepper and white trim"
+                src="/work/hotel-commercial-wide.jpg"
+                alt="Hotel exterior repainted by Alvarez Painters"
                 className="w-full h-72 object-cover"
               />
             </div>
