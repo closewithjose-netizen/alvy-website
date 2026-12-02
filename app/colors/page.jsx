@@ -33,7 +33,14 @@ export default function ColorsIndex() {
         <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {colors.map((c) => (
             <Link key={c.slug} href={`/colors/${c.slug}`} className="group">
-              <img src={c.cover} alt={`Hue Roads ${c.issue}: ${c.name} ${c.code}`} className="w-full shadow-md group-hover:shadow-xl transition" loading="lazy" />
+              {c.cover ? (
+                <img src={c.cover} alt={`Hue Roads ${c.issue}: ${c.name} ${c.code}`} className="w-full shadow-md group-hover:shadow-xl transition" loading="lazy" />
+              ) : (
+                <div className="relative w-full aspect-[4/5] shadow-md group-hover:shadow-xl transition overflow-hidden">
+                  <img src={c.room} alt={c.roomCaption} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+                  <div className="absolute left-0 right-0 bottom-0 h-1/4" style={{ background: c.hex }} />
+                </div>
+              )}
               <div className="mt-3 text-xs uppercase tracking-wider text-ink/50">{c.issue} · {c.tag}</div>
               <div className="font-display text-xl font-semibold mt-1">{c.name} <span className="text-ink/40">{c.code}</span></div>
             </Link>
