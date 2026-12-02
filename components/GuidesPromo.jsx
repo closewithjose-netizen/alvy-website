@@ -1,3 +1,5 @@
+import PaintCan from './PaintCan';
+
 const items = [
   {
     href: '/guides#pro-edition',
@@ -21,7 +23,8 @@ export default function GuidesPromo() {
   return (
     <section id="guides" className="py-20 sm:py-28 bg-ink text-cream relative overflow-hidden">
       <div className="container-page relative">
-        <div className="max-w-2xl">
+        <PaintCan className="absolute right-2 sm:right-8 -top-6 sm:top-0 scale-75 sm:scale-100 origin-top-right" />
+        <div className="max-w-2xl pr-28 sm:pr-0">
           <span className="inline-block text-[11px] uppercase tracking-[0.25em] bg-sage text-white px-3 py-1.5">New · Hue Roads guides</span>
           <h2 className="font-display text-3xl sm:text-5xl font-semibold mt-5 leading-tight">Decide the color before anyone buys a gallon.</h2>
         </div>
