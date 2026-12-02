@@ -11,10 +11,12 @@ import FAQ from '../components/FAQ';
 import FeaturedColor from '../components/FeaturedColor';
 import { colors } from '../lib/colors';
 import Footer from '../components/Footer';
+import SiteHeader from '../components/SiteHeader';
 
 export default function HomePage() {
   return (
     <main className="bg-cream">
+      <SiteHeader />
       {/* ─── HERO (form-first) ─────────────────────────────────── */}
       <section
         id="estimate"
@@ -37,26 +39,6 @@ export default function HomePage() {
             Hue Roads {colors[0].issue}: {colors[0].name} {colors[0].code}, the {colors[0].tag} <span aria-hidden>→</span>
           </a>
         ) : null}
-        <header className="relative z-10 px-6 py-5 flex items-center justify-between">
-          <div className="font-display text-lg font-semibold">
-            Alvarez <span className="text-brand">Painters</span>
-          </div>
-          <nav className="hidden sm:flex items-center gap-6 text-sm text-ink/60">
-            <a href="#work" className="hover:text-ink">Our work</a>
-            <a href="#offers" className="hover:text-ink">What we do</a>
-            <a href="#why" className="hover:text-ink">Why us</a>
-            <a href="#reviews" className="hover:text-ink">Reviews</a>
-            <a href="#faq" className="hover:text-ink">FAQ</a>
-            <a href="/colors" className="hover:text-ink">Hue Roads</a>
-            <a href="/blog" className="hover:text-ink">Blog</a>
-            <a
-              href="tel:+17577196269"
-              className="text-brand hover:text-brand-dark font-medium"
-            >
-              (757) 719-6269
-            </a>
-          </nav>
-        </header>
         <div className="relative z-10 flex-1 flex items-center px-4 pb-10">
           <div className="w-full max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             <LeadForm />
