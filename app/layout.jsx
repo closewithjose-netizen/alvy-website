@@ -12,7 +12,7 @@ export const metadata = {
   title:
     'Alvarez Painters | Commercial & Residential Painting | Newport News & Hampton Roads, VA',
   description:
-    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Bilingual English and Spanish.',
+    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Bilingual English and Spanish.',
   keywords: [
     'commercial painters Newport News',
     'commercial painting Hampton VA',
@@ -21,7 +21,6 @@ export const metadata = {
     'painters Virginia Beach',
     'commercial painters Chesapeake VA',
     'painting company Portsmouth VA',
-    'painters Suffolk VA',
     'restaurant painters Hampton Roads',
     'medical office painting Newport News',
     'multi-location painting program Virginia',
@@ -89,8 +88,7 @@ const businessSchema = {
     { '@type': 'City', name: 'Norfolk' },
     { '@type': 'City', name: 'Virginia Beach' },
     { '@type': 'City', name: 'Chesapeake' },
-    { '@type': 'City', name: 'Portsmouth' },
-    { '@type': 'City', name: 'Suffolk' }
+    { '@type': 'City', name: 'Portsmouth' }
   ],
   geo: { '@type': 'GeoCoordinates', latitude: 37.0871, longitude: -76.473 },
   openingHoursSpecification: [

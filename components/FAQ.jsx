@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'What areas do you serve?',
-    a: 'All of Hampton Roads. On the Peninsula: Newport News, Hampton, York County, and Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. On the Southside: Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.'
+    a: 'All of Hampton Roads. On the Peninsula: Newport News, Hampton, York County, and Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. On the Southside: Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.'
   },
   {
     q: 'Are you licensed and insured?',

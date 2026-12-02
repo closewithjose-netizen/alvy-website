@@ -31,15 +31,14 @@ const areas = [
     ]
   },
   {
-    city: 'Southside — Norfolk to Suffolk',
+    city: 'Southside — Norfolk to Virginia Beach',
     blurb:
-      'We crossed the water in 2026 and the calendar filled fast. Full repaints and commercial interiors in Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk — including recent full-home color transformations in Norfolk. Same standard, same on-time guarantee, both sides of the bridge.',
+      'We crossed the water in 2026 and the calendar filled fast. Full repaints and commercial interiors in Norfolk, Virginia Beach, Chesapeake and Portsmouth — including recent full-home color transformations in Norfolk. Same standard, same on-time guarantee, both sides of the bridge.',
     neighborhoods: [
       'Norfolk',
       'Virginia Beach',
       'Chesapeake',
-      'Portsmouth',
-      'Suffolk'
+      'Portsmouth'
     ]
   }
 ];

@@ -4,11 +4,10 @@ import LeadForm from '../components/LeadForm';
 import TrustStrip from '../components/TrustStrip';
 import OurWork from '../components/OurWork';
 import Offers from '../components/Offers';
-import WhyAlvy from '../components/WhyAlvy';
 import Reviews from '../components/Reviews';
 import Neighborhoods from '../components/Neighborhoods';
 import FAQ from '../components/FAQ';
-import FeaturedColor from '../components/FeaturedColor';
+import GuidesPromo from '../components/GuidesPromo';
 import { colors } from '../lib/colors';
 import Footer from '../components/Footer';
 import SiteHeader from '../components/SiteHeader';
@@ -44,8 +43,8 @@ export default function HomePage() {
             <LeadForm />
             <div className="relative hidden lg:block">
               <img
-                src="/work/staircase-white-oak.jpg"
-                alt="Staircase painted white with stained oak treads by Alvarez Painters"
+                src="/work/color/exterior-cracked-pepper.jpg"
+                alt="Alvarez Painters exterior job with siding shown in Cracked Pepper and white trim"
                 className="w-full aspect-[4/5] object-cover rounded-[2rem] shadow-2xl shadow-ink/25"
               />
               <div className="absolute -left-8 bottom-10 bg-white rounded-2xl shadow-xl shadow-ink/15 px-5 py-4">
@@ -56,13 +55,13 @@ export default function HomePage() {
                 <div className="text-xs text-ink/50">25+ reviews · 3-year warranty</div>
               </div>
               <div className="absolute -top-4 -right-4 rounded-full bg-sage text-white text-xs uppercase tracking-wider px-4 py-2 shadow-lg">
-                Our work, not stock photos
+                Our jobs, not stock photos
               </div>
             </div>
             <div className="lg:hidden -mx-4">
               <img
-                src="/work/staircase-white-oak.jpg"
-                alt="Staircase painted white with stained oak treads by Alvarez Painters"
+                src="/work/color/exterior-cracked-pepper.jpg"
+                alt="Alvarez Painters exterior job with siding shown in Cracked Pepper and white trim"
                 className="w-full h-72 object-cover"
               />
             </div>
@@ -80,10 +79,9 @@ export default function HomePage() {
 
       {/* ─── DEEPER CONTENT ──────────────────────────────────── */}
       <TrustStrip />
-      <FeaturedColor />
       <OurWork />
+      <GuidesPromo />
       <Offers />
-      <WhyAlvy />
       <Reviews />
       <Neighborhoods />
       <FAQ />
