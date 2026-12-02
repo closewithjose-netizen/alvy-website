@@ -11,7 +11,7 @@ const PRODUCTS = {
   designer: [{ label: 'The 2027 Color Guide (Designer Edition)', file: 'Hue-Roads-Color-Guide-2027.pdf' }],
   townhome: [{ label: 'Townhome & Rental Color Guide', file: 'Hue-Roads-Townhome-Color-Guide.pdf' }],
   pro: [
-    { label: 'The Pro Field Guide (English)', file: 'Hue-Roads-Pro-Edition.pdf' },
+    { label: 'Hue Roads Pro (English)', file: 'Hue-Roads-Pro-Edition.pdf' },
     { label: 'Edición Pro (Español)', file: 'Hue-Roads-Edicion-Pro-Espanol.pdf' }
   ]
 };

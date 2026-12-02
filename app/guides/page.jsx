@@ -7,7 +7,7 @@ const SITE_URL = 'https://www.alvarezpainters.com';
 export const metadata = {
   title: 'Hue Roads Color Guides | Downloadable Paint Color Guides | Alvarez Painters',
   description:
-    'Downloadable color guides from Alvarez Painters in Hampton Roads: the 2027 Color Guide, the Townhome & Rental Color Guide, and the Pro Field Guide for painters.',
+    'Downloadable color guides from Alvarez Painters in Hampton Roads: the 2027 Color Guide, the Townhome & Rental Color Guide, and Hue Roads Pro for painters.',
   alternates: { canonical: `${SITE_URL}/guides` },
   openGraph: {
     title: 'Hue Roads Color Guides by Alvarez Painters',
