@@ -31,8 +31,8 @@ function Stars({ count }) {
           width="14"
           height="14"
           viewBox="0 0 24 24"
-          fill={i < count ? '#567A5C' : 'none'}
-          stroke="#567A5C"
+          fill={i < count ? '#E2A93A' : 'none'}
+          stroke="#E2A93A"
           strokeWidth="1.5"
           strokeLinejoin="round"
         >
@@ -47,17 +47,17 @@ export default function Reviews() {
   return (
     <section
       id="reviews"
-      className="py-20 sm:py-28 border-t border-ink/5"
+      className="py-20 sm:py-28 bg-sage text-white relative overflow-hidden"
     >
       <div className="container-page">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div>
-            <span className="pill">Reviews</span>
+            <span className="inline-block text-[11px] uppercase tracking-[0.25em] bg-white/15 px-3 py-1.5 rounded-full">Reviews</span>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold mt-4 leading-tight max-w-xl">
-              5.0 on Google. Real people. Real homes.
+              <span className="text-accent-mustard">5.0</span> on Google. Real people. Real homes.
             </h2>
           </div>
-          <div className="flex items-center gap-3 text-sm text-ink/60">
+          <div className="flex items-center gap-3 text-sm text-white/80 bg-white/10 rounded-full px-4 py-2">
             <Stars count={5} />
             <span>25+ reviews on Google</span>
           </div>
@@ -67,16 +67,16 @@ export default function Reviews() {
           {reviews.map((r) => (
             <article
               key={r.name}
-              className="rounded-3xl bg-white border border-ink/5 p-7 flex flex-col gap-4 relative"
+              className="rounded-3xl bg-white text-ink p-7 flex flex-col gap-4 relative shadow-xl shadow-black/10"
             >
               <div
                 aria-hidden
-                className="absolute top-4 right-5 font-display text-7xl text-brand/15 leading-none select-none pointer-events-none"
+                className="absolute top-4 right-5 font-display text-7xl text-sage/25 leading-none select-none pointer-events-none"
               >
                 “
               </div>
               <Stars count={r.stars} />
-              <p className="text-ink/80 text-sm leading-relaxed italic">
+              <p className="text-ink/80 text-[15px] leading-relaxed">
                 "{r.quote}"
               </p>
               <div className="mt-auto pt-3 border-t border-ink/5">
@@ -89,11 +89,11 @@ export default function Reviews() {
           ))}
         </div>
 
-        <p className="mt-10 text-center text-sm text-ink/60">
+        <p className="mt-10 text-center text-sm text-white/80">
           Want to be the next 5-star?{' '}
           <a
             href="#chat"
-            className="text-brand underline underline-offset-4 hover:text-brand-dark"
+            className="text-white font-semibold underline underline-offset-4 hover:text-accent-mustard"
           >
             Start a chat
           </a>{' '}
