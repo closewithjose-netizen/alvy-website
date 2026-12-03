@@ -2,6 +2,7 @@ import Link from 'next/link';
 import SiteHeader from '../../components/SiteHeader';
 import Footer from '../../components/Footer';
 import LeadForm from '../../components/LeadForm';
+import ArchBackdrop from '../../components/ArchBackdrop';
 import { BuyButton, GuideCover } from '../../components/GuideBits';
 import { getGuide } from '../../lib/guides';
 
@@ -41,7 +42,9 @@ export default function HomeownersPage() {
     <main className="bg-cream min-h-screen">
       <SiteHeader />
 
-      <section className="container-page pt-8 pb-14">
+      <section className="relative overflow-hidden border-b border-ink/5">
+        <ArchBackdrop />
+        <div className="relative container-page pt-10 pb-16">
         <span className="pill">For homeowners</span>
         <h1 className="font-display text-4xl sm:text-6xl font-semibold mt-4 max-w-3xl leading-tight">
           Plan the paint job before you hire anyone.
@@ -50,9 +53,10 @@ export default function HomeownersPage() {
           The expensive mistakes happen before the first coat: the wrong color, the wrong product, no plan.
           Start here and decide early.
         </p>
+        </div>
       </section>
 
-      <section className="container-page pb-16 grid md:grid-cols-3 gap-5">
+      <section className="container-page pt-10 pb-16 grid md:grid-cols-3 gap-5">
         {paths.map((p, i) => (
           <Link key={p.href} href={p.href} className="group rounded-3xl bg-white border border-ink/10 p-7 hover:shadow-xl transition">
             <div className="font-pro text-5xl font-extrabold text-sage leading-none">{String(i + 1).padStart(2, '0')}</div>
