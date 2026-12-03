@@ -6,11 +6,14 @@ import OurWork from '../components/OurWork';
 import Offers from '../components/Offers';
 import WhyAlvy from '../components/WhyAlvy';
 import Reviews from '../components/Reviews';
-import Neighborhoods from '../components/Neighborhoods';
 import FAQ from '../components/FAQ';
 import FeaturedColor from '../components/FeaturedColor';
 import { colors } from '../lib/colors';
 import Footer from '../components/Footer';
+import { NavLinks } from '../components/SiteHeader';
+import Credentials from '../components/Credentials';
+import MeetJose from '../components/MeetJose';
+import GuidesTeaser from '../components/GuidesTeaser';
 
 export default function HomePage() {
   return (
@@ -41,14 +44,9 @@ export default function HomePage() {
           <div className="font-display text-lg font-semibold">
             Alvarez <span className="text-brand">Painters</span>
           </div>
-          <nav className="hidden sm:flex items-center gap-6 text-sm text-ink/60">
-            <a href="#work" className="hover:text-ink">Our work</a>
-            <a href="#offers" className="hover:text-ink">What we do</a>
-            <a href="#why" className="hover:text-ink">Why us</a>
-            <a href="#reviews" className="hover:text-ink">Reviews</a>
-            <a href="#faq" className="hover:text-ink">FAQ</a>
-            <a href="/colors" className="hover:text-ink">Hue Roads</a>
-            <a href="/blog" className="hover:text-ink">Blog</a>
+          <nav className="hidden sm:flex items-center gap-5 text-sm text-ink/70">
+            <a href="#work" className="hidden lg:inline hover:text-ink">Our work</a>
+            <NavLinks />
             <a
               href="tel:+17577196269"
               className="text-brand hover:text-brand-dark font-medium"
@@ -71,7 +69,7 @@ export default function HomePage() {
                   {'★★★★★'}
                 </div>
                 <div className="mt-1 text-sm font-semibold text-ink">5.0 on Google</div>
-                <div className="text-xs text-ink/50">25+ reviews · 3-year warranty</div>
+                <div className="text-xs text-ink/50">20+ reviews · 2-year warranty</div>
               </div>
               <div className="absolute -top-4 -right-4 rounded-full bg-sage text-white text-xs uppercase tracking-wider px-4 py-2 shadow-lg">
                 Our work, not stock photos
@@ -98,12 +96,14 @@ export default function HomePage() {
 
       {/* ─── DEEPER CONTENT ──────────────────────────────────── */}
       <TrustStrip />
+      <Credentials />
       <FeaturedColor />
+      <GuidesTeaser />
       <OurWork />
       <Offers />
       <WhyAlvy />
+      <MeetJose />
       <Reviews />
-      <Neighborhoods />
       <FAQ />
       <Footer />
     </main>

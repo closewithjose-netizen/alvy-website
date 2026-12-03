@@ -32,7 +32,7 @@ export function generateMetadata({ params }) {
 function Block({ block }) {
   if (block.type === 'h2') {
     return (
-      <h2 className="font-display text-2xl font-semibold mt-10 mb-4">
+      <h2 className="font-pro uppercase text-3xl font-bold mt-10 mb-4 tracking-tight">
         {block.text}
       </h2>
     );
@@ -111,7 +111,7 @@ export default function ServicePage({ params }) {
         <div className="text-xs uppercase tracking-wider text-ink/40">
           Alvarez Painters · {page.areaName}
         </div>
-        <h1 className="font-display text-3xl sm:text-4xl font-semibold mt-4 leading-tight">
+        <h1 className="font-pro uppercase text-4xl sm:text-5xl font-extrabold mt-4 leading-none tracking-tight">
           {page.h1}
         </h1>
         <div className="mt-6">

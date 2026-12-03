@@ -28,7 +28,7 @@
   }
   .pill {
     @apply inline-flex items-center gap-2 rounded-full bg-sage-soft text-sage-dark
-      px-3 py-1 text-xs font-medium uppercase tracking-wider;
+      px-3 py-1 text-sm font-pro font-bold uppercase tracking-wider;
   }
 }
 

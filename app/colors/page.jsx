@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../components/SiteHeader';
 import Footer from '../../components/Footer';
 import { colors } from '../../lib/colors';
 
@@ -14,15 +15,7 @@ export const metadata = {
 export default function ColorsIndex() {
   return (
     <main className="bg-cream min-h-screen">
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <nav className="flex items-center gap-6 text-sm text-ink/60">
-          <Link href="/blog" className="hover:text-ink">Blog</Link>
-          <a href="tel:+17577196269" className="text-brand hover:text-brand-dark font-medium">(757) 719-6269</a>
-        </nav>
-      </header>
+      <SiteHeader />
       <section className="container-page pt-8 pb-16">
         <div className="text-xs uppercase tracking-[0.25em] text-ink/50">The Hampton Roads Color Report</div>
         <h1 className="font-display text-5xl font-semibold mt-3">Hue Roads</h1>

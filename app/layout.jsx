@@ -12,7 +12,7 @@ export const metadata = {
   title:
     'Alvarez Painters | Commercial & Residential Painting | Newport News & Hampton Roads, VA',
   description:
-    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Bilingual English and Spanish.',
+    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 2-year warranty. On-time guarantee. Bilingual English and Spanish.',
   keywords: [
     'commercial painters Newport News',
     'commercial painting Hampton VA',
@@ -21,7 +21,6 @@ export const metadata = {
     'painters Virginia Beach',
     'commercial painters Chesapeake VA',
     'painting company Portsmouth VA',
-    'painters Suffolk VA',
     'restaurant painters Hampton Roads',
     'medical office painting Newport News',
     'multi-location painting program Virginia',
@@ -53,7 +52,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Alvarez Painters — Hampton Roads Commercial Painting',
     description:
-      'Commercial-first painting company. Spec-grade expertise. 3-year warranty. 5.0 on Google.',
+      'Commercial-first painting company. Spec-grade expertise. 2-year warranty. 5.0 on Google.',
     images: [`${SITE_URL}/og-image.png`]
   },
   other: {
@@ -73,7 +72,7 @@ const businessSchema = {
   telephone: '+1-757-719-6269',
   email: 'jose@alvarezpainters.com',
   description:
-    'Professional commercial and residential painting company based in Newport News, VA, serving all of Hampton Roads. Commercial interiors for offices, restaurants, retail, medical, and multi-location operators. Full residential repaints and pre-listing refreshes for high-end homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Latino-owned. Bilingual English and Spanish. LGBTQ+ friendly.',
+    'Professional commercial and residential painting company based in Newport News, VA, serving all of Hampton Roads. Commercial interiors for offices, restaurants, retail, medical, and multi-location operators. Full residential repaints and pre-listing refreshes for high-end homes. Spec-grade product expertise. 2-year warranty. On-time guarantee. Latino-owned. Bilingual English and Spanish. LGBTQ+ friendly.',
   priceRange: '$$$',
   address: {
     '@type': 'PostalAddress',
@@ -89,8 +88,7 @@ const businessSchema = {
     { '@type': 'City', name: 'Norfolk' },
     { '@type': 'City', name: 'Virginia Beach' },
     { '@type': 'City', name: 'Chesapeake' },
-    { '@type': 'City', name: 'Portsmouth' },
-    { '@type': 'City', name: 'Suffolk' }
+    { '@type': 'City', name: 'Portsmouth' }
   ],
   geo: { '@type': 'GeoCoordinates', latitude: 37.0871, longitude: -76.473 },
   openingHoursSpecification: [
@@ -110,7 +108,7 @@ const businessSchema = {
   aggregateRating: {
     '@type': 'AggregateRating',
     ratingValue: '5.0',
-    reviewCount: '25',
+    reviewCount: '23',
     bestRating: '5',
     worstRating: '1'
   },
@@ -183,7 +181,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;900&family=Barlow+Condensed:wght@600;700;800&display=swap"
           rel="stylesheet"
         />
         <script

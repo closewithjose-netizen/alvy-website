@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../../components/SiteHeader';
 import { notFound } from 'next/navigation';
 import Footer from '../../../components/Footer';
 import { posts, getPost } from '../../../lib/posts';
@@ -110,21 +111,7 @@ export default function BlogPost({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <nav className="flex items-center gap-6 text-sm text-ink/60">
-          <Link href="/blog" className="hover:text-ink">Blog</Link>
-          <Link href="/#estimate" className="hover:text-ink">Free estimate</Link>
-          <a
-            href="tel:+17577196269"
-            className="text-brand hover:text-brand-dark font-medium"
-          >
-            (757) 719-6269
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       <article className="container-page pt-10 pb-16 max-w-3xl">
         <div className="text-xs uppercase tracking-wider text-ink/40">
