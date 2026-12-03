@@ -79,7 +79,7 @@ export default function ProsPage() {
               ))}
             </ul>
           </section>
-          <Walkthrough guide={pro} />
+          {pro.videoUrl || pro.pageMap.length ? <Walkthrough guide={pro} /> : null}
           <PromiseBlock />
         </>
       ) : null}

@@ -4,7 +4,6 @@ import Footer from '../../components/Footer';
 import LeadForm from '../../components/LeadForm';
 import { BuyButton, GuideCover } from '../../components/GuideBits';
 import { getGuide } from '../../lib/guides';
-import { colors } from '../../lib/colors';
 
 const SITE_URL = 'https://www.alvarezpainters.com';
 
@@ -38,7 +37,6 @@ const paths = [
 
 export default function HomeownersPage() {
   const guide = getGuide('hue-roads-designer');
-  const latest = colors[0];
   return (
     <main className="bg-cream min-h-screen">
       <SiteHeader />
@@ -83,23 +81,6 @@ export default function HomeownersPage() {
               </div>
             </div>
             <GuideCover guide={guide} className="max-w-xs mx-auto" />
-          </div>
-        </section>
-      ) : null}
-
-      {latest ? (
-        <section className="container-page py-16 grid lg:grid-cols-[320px_1fr] gap-10 items-center">
-          <Link href={`/colors/${latest.slug}`}>
-            <img src={latest.cover} alt={`Hue Roads ${latest.issue}: ${latest.name}`} className="w-full shadow-xl" loading="lazy" />
-          </Link>
-          <div>
-            <div className="font-pro uppercase tracking-[0.2em] text-ink font-bold">Latest color report · {latest.issue}</div>
-            <h2 className="font-display text-4xl font-semibold mt-3">
-              {latest.name} <span className="text-ink/40">{latest.code}</span>
-            </h2>
-            <p className="font-display italic text-xl mt-2">{latest.headline}</p>
-            <p className="mt-4 text-ink max-w-xl">{latest.dek}</p>
-            <Link href={`/colors/${latest.slug}`} className="btn-primary mt-6">Read the report</Link>
           </div>
         </section>
       ) : null}
