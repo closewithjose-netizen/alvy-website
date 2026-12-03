@@ -1,18 +1,23 @@
 const pillars = [
   {
-    headline: 'Color is the actual product.',
+    headline: 'Spec-level product expertise.',
     body:
-      'Most painters hand you a fan deck and shrug. We walk the rooms with you, talk about light direction, put real samples on your wall, and you decide with confidence.'
+      'We know which product belongs in which environment before we ever pick up a brush. Medical-grade antimicrobial for clinical spaces. Commercial-grade coatings for high-traffic doors. Competitors rely on others for this. We come with the full package.'
   },
   {
-    headline: 'We show up when we say we will.',
+    headline: 'Coordinated professional crew.',
     body:
-      "Estimate in 24 hours. Start dates honored. Finish dates honored. If we say Tuesday, we're knocking on the door Tuesday."
+      'A crew scaled to each job, owner-supervised from scope to final walkthrough. Multiple painters on big jobs so timelines hold and you are not waiting on one person.'
   },
   {
-    headline: 'Clean enough to invite the in-laws over mid-job.',
+    headline: 'Owner-operated. Jose answers.',
     body:
-      'Drop cloths every day. Daily clean-up. No paint on the lawn, no roller covers in the bushes. You can keep living in the house while we work.'
+      'When you contact Alvarez Painters, you are talking to Jose. Not a call center, not a franchise rep. He answers personally and stays on the job through completion.'
+  },
+  {
+    headline: '2-year warranty. On-time guarantee.',
+    body:
+      'No-peel, no-blister guarantee on every job. And if we do not finish when we said, you get an account credit. We put it in writing because we mean it.'
   }
 ];
 
@@ -22,9 +27,9 @@ export default function WhyUs() {
       <div className="container-page">
         <span className="pill bg-cream/10 text-cream">Why us</span>
         <h2 className="font-display text-3xl sm:text-4xl font-semibold mt-4 max-w-3xl">
-          Three reasons you'll never call another painter.
+          Four things that separate us from every other painter in Hampton Roads.
         </h2>
-        <div className="grid md:grid-cols-3 gap-8 mt-12">
+        <div className="grid md:grid-cols-2 gap-8 mt-12">
           {pillars.map((p, i) => (
             <div key={i}>
               <div className="font-display text-5xl text-brand mb-3">
