@@ -117,6 +117,8 @@ No exclamation points. No emojis. No corporate filler. No "we pride ourselves on
 - painting a 3,000+ sq ft house
 - our 2-year warranty
 - the on-time guarantee
+- photos-to-estimate in one business day
+- the painting crew your restaurant actually needs
 
 ---
 
