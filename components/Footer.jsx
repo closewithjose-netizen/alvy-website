@@ -1,3 +1,8 @@
+import Logo from './Logo';
+
+// Path to the official Pro Referral badge once it is in public/badges/.
+const PRO_REFERRAL_BADGE = null;
+
 const badges = [
   '2-Year Warranty',
   'On-Time Guarantee',
@@ -17,8 +22,18 @@ export default function Footer() {
       <div className="container-page relative">
         <div className="grid sm:grid-cols-3 gap-10">
           <div className="sm:col-span-2">
-            <div className="font-display text-2xl font-semibold">
-              Alvarez <span className="text-brand">Painters</span>
+            <Logo tone="dark" />
+            {/* Home Depot Pro Referral. Use only the official badge file from the
+                Pro Referral account: save it as public/badges/pro-referral.png and
+                set PRO_REFERRAL_BADGE below. Until then a text badge shows. */}
+            <div className="mt-5">
+              {PRO_REFERRAL_BADGE ? (
+                <img src={PRO_REFERRAL_BADGE} alt="The Home Depot Pro Referral" className="h-12 w-auto" />
+              ) : (
+                <span className="inline-block text-[11px] uppercase tracking-wider text-cream/70 border border-cream/25 rounded-md px-3 py-1.5">
+                  Home Depot Pro Referral
+                </span>
+              )}
             </div>
             <p className="text-cream/60 mt-2 text-sm">
               Owner-operated commercial and residential painters serving

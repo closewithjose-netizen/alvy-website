@@ -17,7 +17,7 @@ export default function MeetJose() {
           <h2 className="font-display text-3xl sm:text-4xl font-semibold mt-4">{owner.name}</h2>
           <div className="text-sm text-ink/50 mt-1">{owner.role}</div>
           {owner.bio.map((p) => (
-            <p key={p} className="mt-4 text-ink/75 leading-relaxed">{p}</p>
+            <p key={p} className="mt-4 text-ink leading-relaxed">{p}</p>
           ))}
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="/process" className="btn-ghost">How a job runs</a>

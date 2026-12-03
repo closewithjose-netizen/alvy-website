@@ -6,7 +6,6 @@ import OurWork from '../components/OurWork';
 import Offers from '../components/Offers';
 import WhyAlvy from '../components/WhyAlvy';
 import Reviews from '../components/Reviews';
-import Neighborhoods from '../components/Neighborhoods';
 import FAQ from '../components/FAQ';
 import FeaturedColor from '../components/FeaturedColor';
 import { colors } from '../lib/colors';
@@ -109,7 +108,6 @@ export default function HomePage() {
       <WhyAlvy />
       <MeetJose />
       <Reviews />
-      <Neighborhoods />
       <FAQ />
       <Footer />
     </main>
