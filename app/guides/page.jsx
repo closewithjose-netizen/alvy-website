@@ -87,16 +87,27 @@ export default function GuidesPage() {
                   <span className="text-sm text-ink/60">Instant download after checkout.</span>
                 )}
               </div>
-              <div className="mt-8 grid grid-cols-3 gap-3">
-                {g.previews.map((p, i) => (
-                  <img
-                    key={p}
-                    src={p}
-                    alt={`${g.name} sample page ${i + 1}`}
-                    className="w-full border border-ink/10 shadow-sm"
-                    loading="lazy"
-                  />
-                ))}
+              <div className="mt-8">
+                <div className="text-xs uppercase tracking-[0.22em] text-ink/50 font-semibold">A peek inside</div>
+                <div className="mt-3 grid grid-cols-3 gap-3">
+                  {g.previews.map((p) => (
+                    <figure key={p.src} className="select-none">
+                      <div className="relative overflow-hidden border border-ink/10 bg-cream">
+                        <img
+                          src={p.src}
+                          alt={`${g.name}: ${p.label}`}
+                          className="w-full pointer-events-none"
+                          draggable={false}
+                          loading="lazy"
+                        />
+                        <span className="absolute bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-ink/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-cream">
+                          In the guide
+                        </span>
+                      </div>
+                      <figcaption className="mt-2 text-xs sm:text-sm text-ink/70 leading-snug">{p.label}</figcaption>
+                    </figure>
+                  ))}
+                </div>
               </div>
             </div>
           </article>
