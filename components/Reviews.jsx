@@ -59,7 +59,7 @@ export default function Reviews() {
           </div>
           <div className="flex items-center gap-3 text-sm text-ink/60">
             <Stars count={5} />
-            <span>25+ reviews on Google</span>
+            <span>20+ reviews on Google</span>
           </div>
         </div>
 

@@ -62,7 +62,7 @@ Alvarez Painters is a professional commercial and residential painting company b
 - **LGBTQ+ friendly** — all clients treated with the same professionalism and respect.
 - **3-year warranty** — no-peel, no-blister guarantee on every job.
 - **On-time guarantee** — we finish when we said, or you get an account credit.
-- **5.0 on Google, 25+ reviews.**
+- **5.0 on Google, 20+ reviews.**
 - **Licensed and insured** — licensed under Alvy Color Changes LLC in Virginia.
 
 ---
@@ -70,7 +70,7 @@ Alvarez Painters is a professional commercial and residential painting company b
 ## 5. Service area
 
 Primary (Peninsula): Newport News, Hampton, York County, Poquoson, VA.
-Southside (added 2026-07-08): Norfolk, Virginia Beach, Chesapeake, Portsmouth, Suffolk. We serve all of Hampton Roads. Williamsburg is NOT a primary area.
+Southside (added 2026-07-08): Norfolk, Virginia Beach, Chesapeake, Portsmouth. We serve all of Hampton Roads. Williamsburg is NOT a primary area.
 
 Commercial corridors we target: Jefferson Ave (23602), Oyster Point Business District, Mercury Blvd (Hampton), Warwick Blvd, Coliseum Drive (Hampton).
 
@@ -185,9 +185,9 @@ Below the hero (scroll-down content in this order):
   5. 3-year warranty on every job
   6. On-time guarantee or you get an account credit
 - Reviews (3 real Google reviews — Juliet Bourque, Jessica Tenezaca, Sabrina Rauch)
-- "Where we work" — all of Hampton Roads: Newport News, Hampton, York County, Poquoson + Southside (Norfolk, Virginia Beach, Chesapeake, Portsmouth, Suffolk) with neighborhood chips
+- "Where we work" — all of Hampton Roads: Newport News, Hampton, York County, Poquoson + Southside (Norfolk, Virginia Beach, Chesapeake, Portsmouth) with neighborhood chips
 - FAQ (commercial + residential, updated below)
-- Footer: phone (757) 719-6269 · email jose@alvarezpainters.com · Licensed & Insured · 3-Year Warranty · On-Time Guarantee · 25+ Five-Star Reviews
+- Footer: phone (757) 719-6269 · email jose@alvarezpainters.com · Licensed & Insured · 3-Year Warranty · On-Time Guarantee · 20+ Five-Star Reviews
 
 ---
 
@@ -218,7 +218,7 @@ Yes — that is where we shine. We put multiple painters on a big job simultaneo
 A complete interior or exterior repaint scoped specifically for homes going on the market. We have prepped listings across Hampton Roads — we know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week.
 
 **Q: What areas do you serve?**
-All of Hampton Roads. Peninsula: Newport News, Hampton, York County, Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. Southside: Norfolk, Virginia Beach, Chesapeake, Portsmouth, Suffolk. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.
+All of Hampton Roads. Peninsula: Newport News, Hampton, York County, Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. Southside: Norfolk, Virginia Beach, Chesapeake, Portsmouth. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.
 
 **Q: Are you licensed and insured?**
 Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 3-year no-peel, no-blister warranty and on-time guarantee.
@@ -251,7 +251,7 @@ Blog voice follows section 7. English body with a short "En español" summary bl
 - 2026-11-30: Canonical domain is https://www.alvarezpainters.com (Vercel redirects the bare domain to www). Every SITE_URL constant, canonical tag, sitemap.xml and robots.txt must use the www version — never switch back to the bare domain. Added /privacy (app/privacy/page.jsx, linked in footer, in sitemap) — do not remove; Meta and Google lead forms need it.
 - 2026-11-08: Added three blog posts: winter commercial painting, pre-listing paint guide, medical office painting.
 - 2026-07-28: Virtual estimates launched — written estimate within one business day from customer photos/video, no walkthrough visit needed. Promote on homepage and in lead form confirmation. "Now booking September" messaging active through August (Jose traveling; production resumes September).
-- 2026-07-27 (2): Service area expanded sitewide to all Hampton Roads — Southside cities (Norfolk, Virginia Beach, Chesapeake, Portsmouth, Suffolk) added to schema, metadata, neighborhoods section, and FAQ. Williamsburg removed. Added 5 commercial service/location pages: /commercial-painting-newport-news, /office-painting-hampton, /medical-office-painting-newport-news, /commercial-painting-norfolk, /restaurant-painting-hampton-roads (defined in lib/servicePages.js, rendered by app/[slug]/page.jsx — do not remove). Homepage Offers/FAQ/WhyAlvy rebuilt commercial-first per this document. Removed "licensed VA Realtor" claim (license inactive June 2026 — never reintroduce), removed "professional female crew" and "crew of 8 / no subcontracting" claims (crew model changed July 2026 — use "coordinated professional crew, owner-supervised"). Added og-image.png social share image.
+- 2026-07-27 (2): Service area expanded sitewide to all Hampton Roads — Southside cities (Norfolk, Virginia Beach, Chesapeake, Portsmouth) added to schema, metadata, neighborhoods section, and FAQ. Williamsburg removed. Added 5 commercial service/location pages: /commercial-painting-newport-news, /office-painting-hampton, /medical-office-painting-newport-news, /commercial-painting-norfolk, /restaurant-painting-hampton-roads (defined in lib/servicePages.js, rendered by app/[slug]/page.jsx — do not remove). Homepage Offers/FAQ/WhyAlvy rebuilt commercial-first per this document. Removed "licensed VA Realtor" claim (license inactive June 2026 — never reintroduce), removed "professional female crew" and "crew of 8 / no subcontracting" claims (crew model changed July 2026 — use "coordinated professional crew, owner-supervised"). Added og-image.png social share image.
 - 2026-07-27: Added blog at /blog with first two posts (light colors make small homes feel bigger; staining vs painting). Added sitemap.xml and robots.txt via Next.js app routes. Fixed footer NAP: brand now Alvarez Painters, email now jose@alvarezpainters.com. Added Blog to header nav and footer.
 
 - 2026-05-26: Full rebrand to Alvarez Painters. Virginia SCC DBA registered — Filing No. 26052610046534. DPOR name change form A406-NAMECHG submitted with SCC certificate.
@@ -265,3 +265,4 @@ Blog voice follows section 7. English body with a short "En español" summary bl
 - 2026-05-23: Redesigned hero to app-style chat. Tightened chatbot to qualification flow.
 - 2026-05-23: Added full SEO content stack below hero + JSON-LD schema.
 - 2026-05-23: Removed BBB Accredited and EPA Lead-Safe claims — do not have either.
+- 2026-12-02: Trust and guides pass. Review count corrected to 20+ (Google shows 23; schema reviewCount 23). Suffolk removed from service area (outside area since 2026-11-24). Footer "Insured & Bonded" changed to "Insured" until a bond is confirmed. Added /process (The Plan-First Process), /warranty (full 3-year warranty and on-time guarantee terms), credentials row (lib/trust.js, only verified items render: flip SWaM, EPA RRP and Class A to true when issued), Meet Jose section, and the Hue Roads guides shop: /guides, /guides/[slug], /guides/thank-you (Stripe Payment Link redirect target), Hue Roads Promise, walkthrough video + page map per guide (lib/guides.js). Video script in docs/guide-walkthrough-script.md.

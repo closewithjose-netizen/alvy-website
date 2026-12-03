@@ -2,8 +2,8 @@ const badges = [
   '3-Year Warranty',
   'On-Time Guarantee',
   'Licensed in Virginia',
-  'Insured & Bonded',
-  '25+ 5-Star Reviews'
+  'Insured',
+  '20+ 5-Star Reviews'
 ];
 
 export default function Footer() {
@@ -54,7 +54,9 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li><a href="/#estimate" className="hover:text-brand">Free estimate</a></li>
               <li><a href="/#offers" className="hover:text-brand">What we do</a></li>
-              <li><a href="/#why" className="hover:text-brand">Why us</a></li>
+              <li><a href="/process" className="hover:text-brand">How a job runs</a></li>
+              <li><a href="/warranty" className="hover:text-brand">Warranty terms</a></li>
+              <li><a href="/guides" className="hover:text-brand">Color guides (PDF)</a></li>
               <li><a href="/#reviews" className="hover:text-brand">Reviews</a></li>
               <li><a href="/#faq" className="hover:text-brand">FAQ</a></li>
               <li><a href="/blog" className="hover:text-brand">Blog</a></li>

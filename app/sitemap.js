@@ -1,6 +1,7 @@
 import { posts } from '../lib/posts';
 import { servicePages } from '../lib/servicePages';
 import { colors } from '../lib/colors';
+import { guides } from '../lib/guides';
 
 const SITE_URL = 'https://www.alvarezpainters.com';
 
@@ -57,6 +58,18 @@ export default function sitemap() {
       changeFrequency: 'yearly',
       priority: 0.2
     },
+    ...['process', 'warranty', 'guides'].map((p) => ({
+      url: `${SITE_URL}/${p}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7
+    })),
+    ...guides.filter((g) => g.status !== 'soon').map((g) => ({
+      url: `${SITE_URL}/guides/${g.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8
+    })),
     ...serviceEntries,
     ...colorEntries,
     ...blogEntries
