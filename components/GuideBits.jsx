@@ -92,7 +92,29 @@ export function Walkthrough({ guide }) {
   );
 }
 
-export function PromiseBlock() {
+export function PromiseBlock({ photo }) {
+  if (photo) {
+    return (
+      <section className="relative overflow-hidden text-white">
+        <img src={photo} alt="" aria-hidden className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40" />
+        <div className="relative container-page py-20 sm:py-28">
+          <div className="font-pro uppercase tracking-[0.2em] text-sage-light font-bold">Our word on every guide</div>
+          <h2 className="font-pro uppercase text-5xl sm:text-7xl font-extrabold leading-[0.95] mt-3 tracking-tight max-w-3xl">{promise.name}</h2>
+          <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {promiseLines().map((p, i) => (
+              <div key={p.title} className="rounded-2xl p-6 bg-white/10 backdrop-blur-md border border-white/20">
+                <div className="font-pro text-4xl font-extrabold text-sage-light leading-none">{String(i + 1).padStart(2, '0')}</div>
+                <div className="font-pro uppercase text-2xl font-bold mt-3 leading-tight">{p.title}</div>
+                <p className="text-white/80 mt-2 leading-relaxed">{p.body}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-8 text-sm text-white/60">Photo: commercial exterior repaint by Alvarez Painters.</p>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="bg-sage-soft py-14">
       <div className="container-page">

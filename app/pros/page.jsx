@@ -30,7 +30,7 @@ export default function ProsPage() {
 
       {/* Hero */}
       <section className="bg-ink text-cream">
-        <div className="container-page py-16 sm:py-20 grid lg:grid-cols-[1fr_420px] gap-12 items-center">
+        <div className="container-page py-16 sm:py-20 grid lg:grid-cols-[1fr_480px] gap-10 items-center">
           <div>
             <div className="font-pro uppercase tracking-[0.2em] text-sage-light font-bold">For Pros · Para Pintores</div>
             <h1 className="font-pro uppercase text-5xl sm:text-7xl font-extrabold leading-[0.95] mt-4 tracking-tight">
@@ -49,7 +49,11 @@ export default function ProsPage() {
               </a>
             </div>
           </div>
-          {pro ? <GuideCover guide={pro} className="max-w-sm mx-auto" /> : null}
+          {pro ? (
+            <a href="#pro-guide" className="block relative">
+              <img src="/guides/img/pro-mockup.png" alt={`${pro.name} field guide cover`} className="w-full max-w-lg mx-auto drop-shadow-2xl" />
+            </a>
+          ) : null}
         </div>
       </section>
 
@@ -80,7 +84,7 @@ export default function ProsPage() {
             </ul>
           </section>
           {pro.videoUrl || pro.pageMap.length ? <Walkthrough guide={pro} /> : null}
-          <PromiseBlock />
+          <PromiseBlock photo="/work/hotel-commercial-wide.jpg" />
         </>
       ) : null}
 
