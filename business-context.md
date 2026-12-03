@@ -117,6 +117,8 @@ No exclamation points. No emojis. No corporate filler. No "we pride ourselves on
 - painting a 3,000+ sq ft house
 - our 2-year warranty
 - the on-time guarantee
+- crew that knows the difference between Symmetry and Emerald
+- painter who works around your lunch rush
 
 ---
 
