@@ -2,10 +2,19 @@
 
 import { useEffect } from 'react';
 
-// Sends a GA4/Google Ads event whenever someone taps a phone or email link.
+// Sends a GA4/Google Ads event when someone taps a phone or email link,
+// or a guide checkout button.
 export default function GoogleTagEvents() {
   useEffect(() => {
     function onClick(e) {
+      const buy = e.target.closest && e.target.closest('a[data-event="guide_checkout"]');
+      if (buy && window.gtag) {
+        window.gtag('event', 'begin_checkout', {
+          item_id: buy.getAttribute('data-guide'),
+          page_path: window.location.pathname
+        });
+        return;
+      }
       const a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
       if (!a || !window.gtag) return;
       const isPhone = a.getAttribute('href').startsWith('tel:');

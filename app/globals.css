@@ -28,7 +28,7 @@
   }
   .pill {
     @apply inline-flex items-center gap-2 rounded-full bg-sage-soft text-sage-dark
-      px-3 py-1 text-xs font-medium uppercase tracking-wider;
+      px-3 py-1 text-sm font-pro font-bold uppercase tracking-wider;
   }
 }
 
@@ -58,3 +58,18 @@
 .bg-ink .text-brand, .bg-ink .text-brand-dark { color: #B4CCB0; }
 .bg-ink .hover\:text-brand:hover { color: #D3E3D0; }
 .bg-ink .border-brand { border-color: #B4CCB0; }
+
+/* ─── Hue Roads paint can ─── */
+.paintcan { width: 170px; height: 205px; }
+.paintcan .pc-body { transform-origin: 100px 210px; animation: canfloat 4.5s ease-in-out infinite; }
+.paintcan .pc-shadow { transform-origin: 100px 228px; animation: canshadow 4.5s ease-in-out infinite; }
+.paintcan .pc-hue { animation: canhue 16s linear infinite; }
+.paintcan .pc-lid { transform-origin: 160px 62px; animation: canlid 4.5s ease-in-out infinite; }
+.paintcan .pc-drip { animation: canhue 16s linear infinite, candrip 4.5s ease-in infinite; }
+@keyframes canfloat { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14px) rotate(5deg); } }
+@keyframes canshadow { 0%,100% { transform: scaleX(1); opacity: .9; } 50% { transform: scaleX(.8); opacity: .5; } }
+@keyframes canlid { 0%,60%,100% { transform: rotate(0); } 70% { transform: rotate(-16deg) translateY(-6px); } 80% { transform: rotate(0); } }
+@keyframes candrip { 0%,62% { transform: translateY(0); opacity: 0; } 66% { opacity: 1; } 95% { transform: translateY(150px); opacity: 1; } 100% { transform: translateY(150px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .paintcan * { animation: none !important; }
+}

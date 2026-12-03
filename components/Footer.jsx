@@ -1,9 +1,14 @@
+import Logo from './Logo';
+
+// Path to the official Pro Referral badge once it is in public/badges/.
+const PRO_REFERRAL_BADGE = null;
+
 const badges = [
-  '3-Year Warranty',
+  '2-Year Warranty',
   'On-Time Guarantee',
   'Licensed in Virginia',
-  'Insured & Bonded',
-  '25+ 5-Star Reviews'
+  'Insured',
+  '20+ 5-Star Reviews'
 ];
 
 export default function Footer() {
@@ -17,8 +22,18 @@ export default function Footer() {
       <div className="container-page relative">
         <div className="grid sm:grid-cols-3 gap-10">
           <div className="sm:col-span-2">
-            <div className="font-display text-2xl font-semibold">
-              Alvarez <span className="text-brand">Painters</span>
+            <Logo tone="dark" />
+            {/* Home Depot Pro Referral. Use only the official badge file from the
+                Pro Referral account: save it as public/badges/pro-referral.png and
+                set PRO_REFERRAL_BADGE below. Until then a text badge shows. */}
+            <div className="mt-5">
+              {PRO_REFERRAL_BADGE ? (
+                <img src={PRO_REFERRAL_BADGE} alt="The Home Depot Pro Referral" className="h-12 w-auto" />
+              ) : (
+                <span className="inline-block text-[11px] uppercase tracking-wider text-cream/70 border border-cream/25 rounded-md px-3 py-1.5">
+                  Home Depot Pro Referral
+                </span>
+              )}
             </div>
             <p className="text-cream/60 mt-2 text-sm">
               Owner-operated commercial and residential painters serving
@@ -54,7 +69,10 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li><a href="/#estimate" className="hover:text-brand">Free estimate</a></li>
               <li><a href="/#offers" className="hover:text-brand">What we do</a></li>
-              <li><a href="/#why" className="hover:text-brand">Why us</a></li>
+              <li><a href="/process" className="hover:text-brand">How a job runs</a></li>
+              <li><a href="/warranty" className="hover:text-brand">Warranty terms</a></li>
+              <li><a href="/homeowners" className="hover:text-brand">For homeowners</a></li>
+              <li><a href="/pros" className="hover:text-brand">For pros</a></li>
               <li><a href="/#reviews" className="hover:text-brand">Reviews</a></li>
               <li><a href="/#faq" className="hover:text-brand">FAQ</a></li>
               <li><a href="/blog" className="hover:text-brand">Blog</a></li>

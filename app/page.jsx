@@ -4,17 +4,19 @@ import LeadForm from '../components/LeadForm';
 import TrustStrip from '../components/TrustStrip';
 import OurWork from '../components/OurWork';
 import Offers from '../components/Offers';
-import WhyAlvy from '../components/WhyAlvy';
 import Reviews from '../components/Reviews';
-import Neighborhoods from '../components/Neighborhoods';
 import FAQ from '../components/FAQ';
-import FeaturedColor from '../components/FeaturedColor';
+import GuidesPromo from '../components/GuidesPromo';
 import { colors } from '../lib/colors';
 import Footer from '../components/Footer';
+import SiteHeader from '../components/SiteHeader';
+import Credentials from '../components/Credentials';
+import MeetJose from '../components/MeetJose';
 
 export default function HomePage() {
   return (
     <main className="bg-cream">
+      <SiteHeader />
       {/* ─── HERO (form-first) ─────────────────────────────────── */}
       <section
         id="estimate"
@@ -37,50 +39,30 @@ export default function HomePage() {
             Hue Roads {colors[0].issue}: {colors[0].name} {colors[0].code}, the {colors[0].tag} <span aria-hidden>→</span>
           </a>
         ) : null}
-        <header className="relative z-10 px-6 py-5 flex items-center justify-between">
-          <div className="font-display text-lg font-semibold">
-            Alvarez <span className="text-brand">Painters</span>
-          </div>
-          <nav className="hidden sm:flex items-center gap-6 text-sm text-ink/60">
-            <a href="#work" className="hover:text-ink">Our work</a>
-            <a href="#offers" className="hover:text-ink">What we do</a>
-            <a href="#why" className="hover:text-ink">Why us</a>
-            <a href="#reviews" className="hover:text-ink">Reviews</a>
-            <a href="#faq" className="hover:text-ink">FAQ</a>
-            <a href="/colors" className="hover:text-ink">Hue Roads</a>
-            <a href="/blog" className="hover:text-ink">Blog</a>
-            <a
-              href="tel:+17577196269"
-              className="text-brand hover:text-brand-dark font-medium"
-            >
-              (757) 719-6269
-            </a>
-          </nav>
-        </header>
         <div className="relative z-10 flex-1 flex items-center px-4 pb-10">
           <div className="w-full max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             <LeadForm />
             <div className="relative hidden lg:block">
               <img
-                src="/work/staircase-white-oak.jpg"
-                alt="Staircase painted white with stained oak treads by Alvarez Painters"
-                className="w-full aspect-[4/5] object-cover rounded-[2rem] shadow-2xl shadow-ink/25"
+                src="/work/hotel-commercial.jpg"
+                alt="Hotel exterior repainted by Alvarez Painters"
+                className="w-full aspect-square object-cover rounded-[2rem] shadow-2xl shadow-ink/25"
               />
               <div className="absolute -left-8 bottom-10 bg-white rounded-2xl shadow-xl shadow-ink/15 px-5 py-4">
                 <div className="flex items-center gap-1 text-sage" aria-hidden>
                   {'★★★★★'}
                 </div>
                 <div className="mt-1 text-sm font-semibold text-ink">5.0 on Google</div>
-                <div className="text-xs text-ink/50">25+ reviews · 3-year warranty</div>
+                <div className="text-xs text-ink/50">20+ reviews · 2-year warranty</div>
               </div>
               <div className="absolute -top-4 -right-4 rounded-full bg-sage text-white text-xs uppercase tracking-wider px-4 py-2 shadow-lg">
-                Our work, not stock photos
+                Commercial · Hotel exterior
               </div>
             </div>
             <div className="lg:hidden -mx-4">
               <img
-                src="/work/staircase-white-oak.jpg"
-                alt="Staircase painted white with stained oak treads by Alvarez Painters"
+                src="/work/hotel-commercial-wide.jpg"
+                alt="Hotel exterior repainted by Alvarez Painters"
                 className="w-full h-72 object-cover"
               />
             </div>
@@ -98,12 +80,12 @@ export default function HomePage() {
 
       {/* ─── DEEPER CONTENT ──────────────────────────────────── */}
       <TrustStrip />
-      <FeaturedColor />
+      <Credentials />
       <OurWork />
+      <GuidesPromo />
       <Offers />
-      <WhyAlvy />
+      <MeetJose />
       <Reviews />
-      <Neighborhoods />
       <FAQ />
       <Footer />
     </main>

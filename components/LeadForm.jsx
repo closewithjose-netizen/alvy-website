@@ -13,7 +13,7 @@ const DEFAULT_TOPICS = [
   'a full interior repaint',
   'pre-listing paint for your home',
   'painting a 3,000+ sq ft house',
-  'our 3-year warranty',
+  'our 2-year warranty',
   'the on-time guarantee'
 ];
 

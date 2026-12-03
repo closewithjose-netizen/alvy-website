@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'What is the pre-listing paint refresh?',
-    a: 'A complete interior or exterior repaint scoped specifically for homes going on the market. We have prepped listings across Hampton Roads — we know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week.'
+    a: 'A complete interior or exterior repaint scoped specifically for homes going on the market. We have prepped listings across Hampton Roads — we know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week. If the home goes on the market within 30 days of our walkthrough, the seller or agent can request a 1-year workmanship warranty for the buyer.'
   },
   {
     q: 'Should I stain or paint my cabinets and trim?',
@@ -37,11 +37,11 @@ const faqs = [
   },
   {
     q: 'What areas do you serve?',
-    a: 'All of Hampton Roads. On the Peninsula: Newport News, Hampton, York County, and Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. On the Southside: Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.'
+    a: 'All of Hampton Roads. On the Peninsula: Newport News, Hampton, York County, and Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. On the Southside: Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.'
   },
   {
     q: 'Are you licensed and insured?',
-    a: 'Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 3-year no-peel, no-blister warranty and on-time guarantee.'
+    a: 'Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 2-year no-peel, no-blister warranty and on-time guarantee.'
   },
   {
     q: 'Do you offer free estimates?',
@@ -63,8 +63,21 @@ const faqSchema = {
   }))
 };
 
+const FEATURED = [
+  'What does spec-grade painting mean?',
+  'What is the pre-listing paint refresh?',
+  'How fast can you get me an estimate?'
+];
+const ordered = [
+  ...FEATURED.map((q) => faqs.find((f) => f.q === q)).filter(Boolean),
+  ...faqs.filter((f) => !FEATURED.includes(f.q))
+];
+const SHOWN = 3;
+
 export default function FAQ() {
   const [open, setOpen] = useState(0);
+  const [showAll, setShowAll] = useState(false);
+  const list = showAll ? ordered : ordered.slice(0, SHOWN);
   return (
     <section id="faq" className="py-20 sm:py-28 bg-white border-t border-ink/5">
       <script
@@ -77,7 +90,7 @@ export default function FAQ() {
           Questions clients actually ask.
         </h2>
         <div className="mt-10 divide-y divide-ink/10 border-y border-ink/10">
-          {faqs.map((f, i) => (
+          {list.map((f, i) => (
             <button
               key={f.q}
               onClick={() => setOpen(open === i ? -1 : i)}
@@ -102,13 +115,20 @@ export default function FAQ() {
                     open === i ? 'max-h-96 mt-2' : 'max-h-0'
                   }`}
                 >
-                  <p className="text-ink/70 text-sm leading-relaxed">{f.a}</p>
+                  <p className="text-ink text-sm leading-relaxed">{f.a}</p>
                 </div>
               </div>
             </button>
           ))}
         </div>
-        <p className="mt-10 text-center text-sm text-ink/60">
+        {!showAll ? (
+          <div className="mt-8 text-center">
+            <button type="button" onClick={() => setShowAll(true)} className="btn-ghost">
+              All questions ({ordered.length})
+            </button>
+          </div>
+        ) : null}
+        <p className="mt-10 text-center text-sm text-ink">
           Still have a question?{' '}
           <a href="#estimate" className="text-brand underline underline-offset-4 hover:text-brand-dark">
             Request a free estimate

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../../components/SiteHeader';
 import { notFound } from 'next/navigation';
 import Footer from '../../../components/Footer';
 import LeadForm from '../../../components/LeadForm';
@@ -24,7 +25,7 @@ export function generateMetadata({ params }) {
       description: color.metaDescription,
       type: 'article',
       url,
-      images: [{ url: `${SITE_URL}${color.cover}`, width: 1080, height: 1350 }]
+      images: [{ url: `${SITE_URL}${color.cover || color.room}` }]
     },
     twitter: { card: 'summary_large_image', title, description: color.metaDescription }
   };
@@ -41,18 +42,7 @@ export default function ColorPage({ params }) {
 
   return (
     <main className="bg-cream min-h-screen">
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <nav className="flex items-center gap-6 text-sm text-ink/60">
-          <Link href="/colors" className="hover:text-ink">Hue Roads</Link>
-          <Link href="/blog" className="hover:text-ink">Blog</Link>
-          <a href="tel:+17577196269" className="text-brand hover:text-brand-dark font-medium">
-            (757) 719-6269
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       {/* Hero: cover + facts */}
       <section className="container-page pt-6 pb-14 grid lg:grid-cols-2 gap-10 items-start">
@@ -81,13 +71,22 @@ export default function ColorPage({ params }) {
             </dl>
           </div>
         </div>
-        <img
-          src={color.cover}
-          alt={`Hue Roads ${color.issue} cover featuring ${color.name} ${color.code}`}
-          className="w-full max-w-md mx-auto lg:ml-auto shadow-xl"
-          width={1080}
-          height={1350}
-        />
+        {color.cover ? (
+          <img
+            src={color.cover}
+            alt={`Hue Roads ${color.issue} cover featuring ${color.name} ${color.code}`}
+            className="w-full max-w-md mx-auto lg:ml-auto shadow-xl"
+            width={1080}
+            height={1350}
+          />
+        ) : (
+          <div className="relative w-full max-w-md mx-auto lg:ml-auto aspect-[4/5] shadow-xl overflow-hidden">
+            <img src={color.room} alt={color.roomCaption} className="absolute inset-0 w-full h-full object-cover" />
+            <div className="absolute left-0 right-0 bottom-0 px-4 py-3 text-sm font-semibold" style={{ background: color.hex, color: color.lrv < 40 ? '#fff' : '#1E2B45' }}>
+              {color.name} · {color.code}
+            </div>
+          </div>
+        )}
       </section>
 
       {/* How it feels */}
@@ -95,7 +94,7 @@ export default function ColorPage({ params }) {
         <div className="container-page grid lg:grid-cols-2 gap-10 items-center">
           <img
             src={color.room}
-            alt={`A living room with walls in ${color.name}, shown for mood`}
+            alt={color.roomCaption || `A living room with walls in ${color.name}, shown for mood`}
             className="w-full rounded-2xl"
             loading="lazy"
           />
@@ -104,7 +103,7 @@ export default function ColorPage({ params }) {
             {color.feels.map((t) => (
               <p key={t} className="mt-4 text-ink/75 leading-relaxed">{t}</p>
             ))}
-            <p className="mt-4 text-xs text-ink/40">Room image is a mood illustration, not an Alvarez Painters job.</p>
+            <p className="mt-4 text-xs text-ink/40">{color.roomCaption || 'Room image is a mood illustration, not an Alvarez Painters job.'}</p>
           </div>
         </div>
       </section>
@@ -124,7 +123,7 @@ export default function ColorPage({ params }) {
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">What to pair it with</h2>
-          <p className="text-sm text-ink/60 mt-2">Coordinating colors listed by {color.brand}.</p>
+          <p className="text-sm text-ink/60 mt-2">{color.pairingsNote || `Coordinating colors listed by ${color.brand}.`}</p>
           <div className="mt-6 grid sm:grid-cols-3 gap-4">
             {color.pairings.map((p) => (
               <div key={p.code} className="bg-white rounded-xl p-3 border border-ink/10">
@@ -149,6 +148,7 @@ export default function ColorPage({ params }) {
             <h3 className="font-display text-2xl font-semibold mt-10">Where to get it</h3>
             <p className="mt-3 text-ink/80 leading-relaxed">{color.whereToGet}</p>
           </div>
+          {color.video ? (
           <div className="flex flex-col items-center">
             <video
               src={color.video}
@@ -164,6 +164,13 @@ export default function ColorPage({ params }) {
               Planning a paint job? Decide the color early and get it right the first time.
             </p>
           </div>
+          ) : (
+          <div className="bg-white rounded-2xl p-6 border border-ink/10">
+            <div className="text-xs uppercase tracking-[0.2em] text-ink/50">Planning a paint job?</div>
+            <p className="font-display text-2xl font-semibold mt-2">Decide the color early. Get it right the first time.</p>
+            <p className="mt-3 text-ink/70 text-sm">Text PLAN to (757) 719-6269 and tell us about the room.</p>
+          </div>
+          )}
         </div>
       </section>
 

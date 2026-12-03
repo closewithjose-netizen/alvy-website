@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../components/SiteHeader';
 import Footer from '../../components/Footer';
 import LeadForm from '../../components/LeadForm';
 
@@ -65,17 +66,7 @@ export default function MoveInPaintingPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <a
-          href="tel:+17577196269"
-          className="text-brand hover:text-brand-dark font-medium text-sm"
-        >
-          (757) 719-6269
-        </a>
-      </header>
+      <SiteHeader />
 
       <section className="container-page pt-8 pb-16 grid lg:grid-cols-2 gap-12 items-start">
         <div>
