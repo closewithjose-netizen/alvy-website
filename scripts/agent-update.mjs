@@ -117,13 +117,14 @@ async function planUpdates(files) {
     .join('\n')
     .trim();
 
-  // Strip code-fences if Claude wrapped the JSON
-  const cleaned = text
-    .replace(/^```(?:json)?\n?/, '')
-    .replace(/\n?```$/, '')
-    .trim();
-
-  return JSON.parse(cleaned);
+  // The model sometimes adds a sentence or code fences around the JSON.
+  // Parse the outermost {...} object instead of the raw text.
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  if (start === -1 || end <= start) {
+    throw new Error(`agent reply had no JSON object: ${text.slice(0, 200)}`);
+  }
+  return JSON.parse(text.slice(start, end + 1));
 }
 
 async function applyHeadlineAdditions(additions) {
