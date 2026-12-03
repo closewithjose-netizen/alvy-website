@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../../components/SiteHeader';
 import { notFound } from 'next/navigation';
 import Footer from '../../../components/Footer';
 import LeadForm from '../../../components/LeadForm';
@@ -41,18 +42,7 @@ export default function ColorPage({ params }) {
 
   return (
     <main className="bg-cream min-h-screen">
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <nav className="flex items-center gap-6 text-sm text-ink/60">
-          <Link href="/colors" className="hover:text-ink">Hue Roads</Link>
-          <Link href="/blog" className="hover:text-ink">Blog</Link>
-          <a href="tel:+17577196269" className="text-brand hover:text-brand-dark font-medium">
-            (757) 719-6269
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       {/* Hero: cover + facts */}
       <section className="container-page pt-6 pb-14 grid lg:grid-cols-2 gap-10 items-start">

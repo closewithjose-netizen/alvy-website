@@ -45,7 +45,7 @@ export default function WhyAlvy() {
               <div className="h-3" style={{ background: p.color }} aria-hidden />
               <div className="p-6">
                 <div
-                  className="font-display text-5xl font-extrabold leading-none"
+                  className="font-pro text-6xl font-extrabold leading-none"
                   style={{ color: p.color }}
                 >
                   {String(i + 1).padStart(2, '0')}

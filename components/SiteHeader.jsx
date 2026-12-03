@@ -1,18 +1,42 @@
 import Link from 'next/link';
+import { navLinks } from '../lib/nav';
 
-// Header for inner pages (process, warranty, guides).
+export function NavLinks() {
+  return (
+    <>
+      {navLinks.map((l) =>
+        l.highlight ? (
+          <Link
+            key={l.href}
+            href={l.href}
+            className={`font-pro uppercase tracking-wide font-bold text-[13px] rounded-full px-3 py-1.5 ${
+              l.highlight === 'sage'
+                ? 'bg-sage-soft text-sage-dark hover:bg-sage hover:text-white'
+                : 'bg-ink text-cream hover:bg-brand-dark'
+            }`}
+          >
+            {l.label}
+          </Link>
+        ) : (
+          <Link key={l.href} href={l.href} className="hidden md:inline hover:text-ink">
+            {l.label}
+          </Link>
+        )
+      )}
+    </>
+  );
+}
+
+// Header for inner pages.
 export default function SiteHeader() {
   return (
-    <header className="px-6 py-5 flex items-center justify-between">
-      <Link href="/" className="font-display text-lg font-semibold">
+    <header className="px-6 py-5 flex items-center justify-between gap-4">
+      <Link href="/" className="font-display text-lg font-semibold shrink-0">
         Alvarez <span className="text-brand">Painters</span>
       </Link>
-      <nav className="flex items-center gap-4 sm:gap-6 text-sm text-ink/60">
-        <Link href="/process" className="hidden sm:inline hover:text-ink">Process</Link>
-        <Link href="/warranty" className="hidden sm:inline hover:text-ink">Warranty</Link>
-        <Link href="/guides" className="hover:text-ink">Guides</Link>
-        <Link href="/colors" className="hidden sm:inline hover:text-ink">Hue Roads</Link>
-        <a href="tel:+17577196269" className="text-brand hover:text-brand-dark font-medium">
+      <nav className="flex items-center gap-3 sm:gap-5 text-sm text-ink/70">
+        <NavLinks />
+        <a href="tel:+17577196269" className="hidden sm:inline text-brand hover:text-brand-dark font-medium">
           (757) 719-6269
         </a>
       </nav>

@@ -10,6 +10,7 @@ import FAQ from '../components/FAQ';
 import FeaturedColor from '../components/FeaturedColor';
 import { colors } from '../lib/colors';
 import Footer from '../components/Footer';
+import { NavLinks } from '../components/SiteHeader';
 import Credentials from '../components/Credentials';
 import MeetJose from '../components/MeetJose';
 import GuidesTeaser from '../components/GuidesTeaser';
@@ -43,14 +44,9 @@ export default function HomePage() {
           <div className="font-display text-lg font-semibold">
             Alvarez <span className="text-brand">Painters</span>
           </div>
-          <nav className="hidden sm:flex items-center gap-6 text-sm text-ink/60">
-            <a href="#work" className="hover:text-ink">Our work</a>
-            <a href="#offers" className="hover:text-ink">What we do</a>
-            <a href="/process" className="hover:text-ink">Process</a>
-            <a href="#reviews" className="hover:text-ink">Reviews</a>
-            <a href="#faq" className="hover:text-ink">FAQ</a>
-            <a href="/colors" className="hover:text-ink">Hue Roads</a>
-            <a href="/guides" className="hover:text-ink">Guides</a>
+          <nav className="hidden sm:flex items-center gap-5 text-sm text-ink/70">
+            <a href="#work" className="hidden lg:inline hover:text-ink">Our work</a>
+            <NavLinks />
             <a
               href="tel:+17577196269"
               className="text-brand hover:text-brand-dark font-medium"

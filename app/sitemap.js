@@ -58,7 +58,7 @@ export default function sitemap() {
       changeFrequency: 'yearly',
       priority: 0.2
     },
-    ...['process', 'warranty', 'guides'].map((p) => ({
+    ...['process', 'warranty', 'guides', 'homeowners', 'pros'].map((p) => ({
       url: `${SITE_URL}/${p}`,
       lastModified: new Date(),
       changeFrequency: 'monthly',

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SiteHeader from '../../components/SiteHeader';
 import Footer from '../../components/Footer';
 import { posts } from '../../lib/posts';
 
@@ -30,21 +31,7 @@ export default function BlogIndex() {
   const sorted = [...posts].sort((a, b) => (a.date < b.date ? 1 : -1));
   return (
     <main className="bg-cream min-h-screen">
-      <header className="px-6 py-5 flex items-center justify-between">
-        <Link href="/" className="font-display text-lg font-semibold">
-          Alvarez <span className="text-brand">Painters</span>
-        </Link>
-        <nav className="flex items-center gap-6 text-sm text-ink/60">
-          <Link href="/" className="hover:text-ink">Home</Link>
-          <Link href="/#estimate" className="hover:text-ink">Free estimate</Link>
-          <a
-            href="tel:+17577196269"
-            className="text-brand hover:text-brand-dark font-medium"
-          >
-            (757) 719-6269
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       <section className="container-page pt-10 pb-20">
         <h1 className="font-display text-4xl sm:text-5xl font-semibold max-w-2xl">

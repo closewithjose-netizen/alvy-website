@@ -71,7 +71,8 @@ export default function Footer() {
               <li><a href="/#offers" className="hover:text-brand">What we do</a></li>
               <li><a href="/process" className="hover:text-brand">How a job runs</a></li>
               <li><a href="/warranty" className="hover:text-brand">Warranty terms</a></li>
-              <li><a href="/guides" className="hover:text-brand">Color guides (PDF)</a></li>
+              <li><a href="/homeowners" className="hover:text-brand">For homeowners</a></li>
+              <li><a href="/pros" className="hover:text-brand">For pros</a></li>
               <li><a href="/#reviews" className="hover:text-brand">Reviews</a></li>
               <li><a href="/#faq" className="hover:text-brand">FAQ</a></li>
               <li><a href="/blog" className="hover:text-brand">Blog</a></li>

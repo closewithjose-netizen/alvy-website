@@ -17,7 +17,7 @@ export default function GuidesTeaser() {
             video that tells you which pages to open.
           </p>
         </div>
-        <a href="/guides" className="btn-primary">See the guides</a>
+        <a href="/homeowners" className="btn-primary">Start with the color</a>
       </div>
     </section>
   );

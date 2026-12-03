@@ -28,7 +28,9 @@ module.exports = {
       },
       fontFamily: {
         display: ['"Fraunces"', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif']
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        // Bold condensed for numbers, labels and everything aimed at pros
+        pro: ['"Barlow Condensed"', '"Arial Narrow"', 'sans-serif']
       },
       animation: {
         'fade-up': 'fadeUp 600ms ease-out both',

@@ -74,7 +74,7 @@ export default function Reviews() {
           <div className="rounded-3xl border border-ink/10 bg-white shadow-lg shadow-ink/5 px-7 py-5 min-w-[260px]">
             <GoogleStrip />
             <div className="flex items-end gap-3 mt-4">
-              <div className="font-display text-6xl font-extrabold leading-none" style={{ color: GOLD }}>
+              <div className="font-pro text-7xl font-extrabold leading-none" style={{ color: GOLD }}>
                 5.0
               </div>
               <div className="pb-1">
