@@ -12,7 +12,7 @@ export const metadata = {
   title:
     'Alvarez Painters | Commercial & Residential Painting | Newport News & Hampton Roads, VA',
   description:
-    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Bilingual English and Spanish.',
+    'Professional commercial and residential painting company serving all of Hampton Roads, VA — Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, and Portsmouth. Commercial interiors, multi-location programs, full home repaints, and 3,000+ sq ft homes. Spec-grade product expertise. 2-year warranty. On-time guarantee. Bilingual English and Spanish.',
   keywords: [
     'commercial painters Newport News',
     'commercial painting Hampton VA',
@@ -52,7 +52,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Alvarez Painters — Hampton Roads Commercial Painting',
     description:
-      'Commercial-first painting company. Spec-grade expertise. 3-year warranty. 5.0 on Google.',
+      'Commercial-first painting company. Spec-grade expertise. 2-year warranty. 5.0 on Google.',
     images: [`${SITE_URL}/og-image.png`]
   },
   other: {
@@ -72,7 +72,7 @@ const businessSchema = {
   telephone: '+1-757-719-6269',
   email: 'jose@alvarezpainters.com',
   description:
-    'Professional commercial and residential painting company based in Newport News, VA, serving all of Hampton Roads. Commercial interiors for offices, restaurants, retail, medical, and multi-location operators. Full residential repaints and pre-listing refreshes for high-end homes. Spec-grade product expertise. 3-year warranty. On-time guarantee. Latino-owned. Bilingual English and Spanish. LGBTQ+ friendly.',
+    'Professional commercial and residential painting company based in Newport News, VA, serving all of Hampton Roads. Commercial interiors for offices, restaurants, retail, medical, and multi-location operators. Full residential repaints and pre-listing refreshes for high-end homes. Spec-grade product expertise. 2-year warranty. On-time guarantee. Latino-owned. Bilingual English and Spanish. LGBTQ+ friendly.',
   priceRange: '$$$',
   address: {
     '@type': 'PostalAddress',

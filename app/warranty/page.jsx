@@ -5,9 +5,9 @@ import { warranty, onTimeGuarantee } from '../../lib/trust';
 const SITE_URL = 'https://www.alvarezpainters.com';
 
 export const metadata = {
-  title: '3-Year Workmanship Warranty and On-Time Guarantee | Alvarez Painters',
+  title: '2-Year Workmanship Warranty and On-Time Guarantee | Alvarez Painters',
   description:
-    'The full terms of the Alvarez Painters 3-year workmanship warranty and on-time guarantee: what is covered, what is not, how to file a claim, and how it transfers when you sell.',
+    'The full terms of the Alvarez Painters 2-year workmanship warranty and on-time guarantee: what is covered, what is not, how to file a claim, and how it transfers when you sell.',
   alternates: { canonical: `${SITE_URL}/warranty` }
 };
 

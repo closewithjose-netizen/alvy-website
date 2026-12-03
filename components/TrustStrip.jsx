@@ -1,6 +1,6 @@
 const stats = [
   { big: '5.0', small: 'on Google · 20+ reviews' },
-  { big: '3-yr', small: 'warranty on every job' },
+  { big: '2-yr', small: 'warranty on every job' },
   { big: '24h', small: 'estimate turnaround' },
   { big: 'On-time', small: 'guaranteed — or we credit you' }
 ];

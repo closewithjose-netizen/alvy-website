@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'Are you licensed and insured?',
-    a: 'Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 3-year no-peel, no-blister warranty and on-time guarantee.'
+    a: 'Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 2-year no-peel, no-blister warranty and on-time guarantee.'
   },
   {
     q: 'Do you offer free estimates?',

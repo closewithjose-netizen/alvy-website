@@ -90,7 +90,7 @@ export default function GuidePage({ params }) {
           <h2 className="font-display text-3xl font-semibold">Picked your colors?</h2>
           <p className="mt-4 text-ink/75 leading-relaxed">
             The guide gets you to a short list. If you want it on the walls, we plan the job with you and put
-            it in writing, with a finish date and a 3-year warranty.
+            it in writing, with a finish date and a 2-year warranty.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 lg:justify-end">

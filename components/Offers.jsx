@@ -27,7 +27,7 @@ const offers = [
     tag: 'Residential',
     title: 'Full Exterior Repaints',
     blurb:
-      'Complete exterior repaints built for Hampton Roads weather — salt air, storm exposure, and sun. Real prep before any paint goes on, and a 3-year no-peel, no-blister warranty behind it.'
+      'Complete exterior repaints built for Hampton Roads weather — salt air, storm exposure, and sun. Real prep before any paint goes on, and a 2-year no-peel, no-blister warranty behind it.'
   },
   {
     tag: 'Big Houses',

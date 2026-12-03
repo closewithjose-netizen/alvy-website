@@ -20,7 +20,7 @@ const pillars = [
       'English and Spanish, on the phone and on the job. Every client treated with the same professionalism and respect. ¿Hablamos español? Claro que sí.'
   },
   {
-    title: '3-year warranty.',
+    title: '2-year warranty.',
     body:
       'No-peel, no-blister guarantee on every job. If the finish fails on us, we come back.'
   },

@@ -9,7 +9,7 @@ const SITE_URL = 'https://www.alvarezpainters.com';
 export const metadata = {
   title: `${processName}: How a Paint Job Runs | Alvarez Painters`,
   description:
-    'How Alvarez Painters runs a paint job in Hampton Roads: a 15-minute plan call, color and product decided before anything is bought, a written scope with a finish date, owner supervision, daily updates and a 3-year warranty.',
+    'How Alvarez Painters runs a paint job in Hampton Roads: a 15-minute plan call, color and product decided before anything is bought, a written scope with a finish date, owner supervision, daily updates and a 2-year warranty.',
   alternates: { canonical: `${SITE_URL}/process` }
 };
 
@@ -68,9 +68,9 @@ export default function ProcessPage() {
           <p className="mt-3 text-sm text-ink/60 leading-relaxed">{onTimeGuarantee.excludes}</p>
         </div>
         <div>
-          <h2 className="font-display text-3xl font-semibold">3-year warranty</h2>
+          <h2 className="font-display text-3xl font-semibold">2-year warranty</h2>
           <p className="mt-4 text-ink/75 leading-relaxed">
-            Peeling, blistering or flaking from our prep or application gets fixed at no cost for three years.
+            Peeling, blistering or flaking from our prep or application gets fixed at no cost for two years.
             The full terms are public, so you know exactly what is covered before you sign.
           </p>
           <a href="/warranty" className="btn-ghost mt-5">Read the warranty terms</a>

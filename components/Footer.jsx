@@ -1,5 +1,5 @@
 const badges = [
-  '3-Year Warranty',
+  '2-Year Warranty',
   'On-Time Guarantee',
   'Licensed in Virginia',
   'Insured',

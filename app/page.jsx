@@ -74,7 +74,7 @@ export default function HomePage() {
                   {'★★★★★'}
                 </div>
                 <div className="mt-1 text-sm font-semibold text-ink">5.0 on Google</div>
-                <div className="text-xs text-ink/50">20+ reviews · 3-year warranty</div>
+                <div className="text-xs text-ink/50">20+ reviews · 2-year warranty</div>
               </div>
               <div className="absolute -top-4 -right-4 rounded-full bg-sage text-white text-xs uppercase tracking-wider px-4 py-2 shadow-lg">
                 Our work, not stock photos

@@ -60,7 +60,7 @@ Alvarez Painters is a professional commercial and residential painting company b
 - **Latino-owned** — Jose Melendez Alvarez, Newport News based.
 - **Bilingual English + Spanish** — bilingual owner and crew.
 - **LGBTQ+ friendly** — all clients treated with the same professionalism and respect.
-- **3-year warranty** — no-peel, no-blister guarantee on every job.
+- **2-year warranty** — no-peel, no-blister guarantee on every job.
 - **On-time guarantee** — we finish when we said, or you get an account credit.
 - **5.0 on Google, 20+ reviews.**
 - **Licensed and insured** — licensed under Alvy Color Changes LLC in Virginia.
@@ -115,7 +115,7 @@ No exclamation points. No emojis. No corporate filler. No "we pride ourselves on
 - a full interior repaint
 - pre-listing paint for your home
 - painting a 3,000+ sq ft house
-- our 3-year warranty
+- our 2-year warranty
 - the on-time guarantee
 
 ---
@@ -170,7 +170,7 @@ Landing page is chat-first — minimal hero with greeting + rotating subtitle + 
 
 Below the hero (scroll-down content in this order):
 
-- Trust strip: 5.0 Google · 3-yr warranty · 24h estimate · on-time guarantee · Professional crew
+- Trust strip: 5.0 Google · 2-yr warranty · 24h estimate · on-time guarantee · Professional crew
 - "What we do" — service cards in this priority order:
   1. **Commercial Interior** (featured) — offices, restaurants, retail, medical, multi-location programs
   2. **Pre-Listing Paint Refresh** — we know what listings need and what buyers notice
@@ -182,12 +182,12 @@ Below the hero (scroll-down content in this order):
   2. Coordinated professional crew — owner-supervised on every job
   3. Owner-operated — Jose answers personally
   4. Latino-owned · Bilingual · LGBTQ+ friendly
-  5. 3-year warranty on every job
+  5. 2-year warranty on every job
   6. On-time guarantee or you get an account credit
 - Reviews (3 real Google reviews — Juliet Bourque, Jessica Tenezaca, Sabrina Rauch)
 - "Where we work" — all of Hampton Roads: Newport News, Hampton, York County, Poquoson + Southside (Norfolk, Virginia Beach, Chesapeake, Portsmouth) with neighborhood chips
 - FAQ (commercial + residential, updated below)
-- Footer: phone (757) 719-6269 · email jose@alvarezpainters.com · Licensed & Insured · 3-Year Warranty · On-Time Guarantee · 20+ Five-Star Reviews
+- Footer: phone (757) 719-6269 · email jose@alvarezpainters.com · Licensed & Insured · 2-Year Warranty · On-Time Guarantee · 20+ Five-Star Reviews
 
 ---
 
@@ -221,7 +221,7 @@ A complete interior or exterior repaint scoped specifically for homes going on t
 All of Hampton Roads. Peninsula: Newport News, Hampton, York County, Poquoson — including Kiln Creek, Port Warwick, Hidenwood, Riverside, Hilton Village, Fox Hill, Farmington, Olde Wythe, and Phoebus. Southside: Norfolk, Virginia Beach, Chesapeake, Portsmouth. Commercial work throughout the Jefferson Ave, Oyster Point, and Mercury Blvd corridors.
 
 **Q: Are you licensed and insured?**
-Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 3-year no-peel, no-blister warranty and on-time guarantee.
+Yes — fully licensed in Virginia under Alvy Color Changes LLC (DBA Alvarez Painters) and insured. Every job is backed by our 2-year no-peel, no-blister warranty and on-time guarantee.
 
 **Q: Do you offer free estimates?**
 Always. No obligation, no hard sell. Commercial or residential — free estimate within 24 hours.
@@ -265,4 +265,5 @@ Blog voice follows section 7. English body with a short "En español" summary bl
 - 2026-05-23: Redesigned hero to app-style chat. Tightened chatbot to qualification flow.
 - 2026-05-23: Added full SEO content stack below hero + JSON-LD schema.
 - 2026-05-23: Removed BBB Accredited and EPA Lead-Safe claims — do not have either.
-- 2026-12-02: Trust and guides pass. Review count corrected to 20+ (Google shows 23; schema reviewCount 23). Suffolk removed from service area (outside area since 2026-11-24). Footer "Insured & Bonded" changed to "Insured" until a bond is confirmed. Added /process (The Plan-First Process), /warranty (full 3-year warranty and on-time guarantee terms), credentials row (lib/trust.js, only verified items render: flip SWaM, EPA RRP and Class A to true when issued), Meet Jose section, and the Hue Roads guides shop: /guides, /guides/[slug], /guides/thank-you (Stripe Payment Link redirect target), Hue Roads Promise, walkthrough video + page map per guide (lib/guides.js). Video script in docs/guide-walkthrough-script.md.
+- 2026-12-02: Trust and guides pass. Review count corrected to 20+ (Google shows 23; schema reviewCount 23). Suffolk removed from service area (outside area since 2026-11-24). Footer "Insured & Bonded" changed to "Insured" until a bond is confirmed. Added /process (The Plan-First Process), /warranty (full warranty and on-time guarantee terms), credentials row (lib/trust.js, only verified items render: flip SWaM, EPA RRP and Class A to true when issued), Meet Jose section, and the Hue Roads guides shop: /guides, /guides/[slug], /guides/thank-you (Stripe Payment Link redirect target), Hue Roads Promise, walkthrough video + page map per guide (lib/guides.js). Video script in docs/guide-walkthrough-script.md.
+- 2026-12-02 (2): Workmanship warranty reduced from 3 years to 2 years sitewide (owner decision, liability). Never reintroduce 3 years.
