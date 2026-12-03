@@ -1,39 +1,39 @@
 const services = [
   {
-    title: 'Interior painting',
+    title: 'Commercial Interior Painting',
     blurb:
-      'Walls, trim, ceilings, accent walls. Sharp lines, no roller marks, clean job sites.',
+      'Offices, restaurants, retail spaces, medical suites, multi-location programs. We work around your business hours and coordinate the crew so the job finishes on schedule.',
+    icon: '🏢'
+  },
+  {
+    title: 'Pre-Listing Paint Refresh',
+    blurb:
+      'Full interior or exterior repaint scoped for homes going on the market. We know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week.',
+    icon: '🏷'
+  },
+  {
+    title: 'Full Interior Repaints',
+    blurb:
+      'Full homes only — no single rooms, no accent walls. A coordinated crew scaled to the job, owner-supervised from scope to final walkthrough.',
     icon: '🛋'
   },
   {
-    title: 'Exterior painting',
+    title: 'Full Exterior Repaints',
     blurb:
-      'Siding, doors, fences, stucco refresh. Prep that actually lasts through a winter.',
+      'Siding, doors, trim — the whole envelope. Prep that actually lasts. Full homes only.',
     icon: '🏡'
   },
   {
-    title: 'Cabinet refinishing',
+    title: 'Large Homes 3,000+ sq ft',
     blurb:
-      'Sprayed, smooth, factory-finish kitchens and baths. New look without new boxes.',
-    icon: '🪵'
+      'Multiple painters on site simultaneously so a 4,000 sq ft repaint does not drag on for a month. Detailed scope, daily progress, done on the date we promised.',
+    icon: '📐'
   },
   {
-    title: 'Color consultations',
+    title: 'Multi-Location Programs',
     blurb:
-      'Samples on your wall, written palette, 45 minutes. $150, credited if we get the job.',
-    icon: '🎨'
-  },
-  {
-    title: 'Unit turns',
-    blurb:
-      'Property managers — fast, repeatable, paint+patch turnover work between tenants.',
-    icon: '🔑'
-  },
-  {
-    title: 'Wallpaper + repairs',
-    blurb:
-      'Removal, drywall repair, texture matching. The annoying stuff before the fun part.',
-    icon: '🩹'
+      'Own or manage more than one location? One relationship, one vendor, consistent results across all your sites. We build the program around your schedule.',
+    icon: '📍'
   }
 ];
 
@@ -44,7 +44,7 @@ export default function Services() {
         <div className="max-w-2xl mb-12">
           <span className="pill">What we do</span>
           <h2 className="font-display text-3xl sm:text-4xl font-semibold mt-4">
-            We paint, finish, and help you stop second-guessing the color.
+            Full projects. Commercial-first. No small jobs.
           </h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
