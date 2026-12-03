@@ -117,24 +117,35 @@ export default function Reviews() {
           .
         </p>
 
-        <div id="neighborhoods" className="mt-20 pt-16 border-t border-ink/10">
-          <h2 className="font-display text-3xl sm:text-4xl font-semibold max-w-3xl leading-tight text-ink">
-            All of Hampton Roads. Both sides of the water.
-          </h2>
-          <div className="grid lg:grid-cols-3 gap-5 mt-10">
-            {areas.map((a) => (
-              <article key={a.city} className="rounded-3xl bg-cream border border-ink/5 p-7">
-                <h3 className="font-display text-2xl font-semibold text-ink">{a.city}</h3>
-                <p className="mt-3 text-sm text-ink leading-relaxed">{a.blurb}</p>
-                <div className="mt-5 flex flex-wrap gap-1.5">
-                  {a.neighborhoods.map((n) => (
-                    <span key={n} className="text-[11px] rounded-full bg-brand-soft text-brand-dark px-2.5 py-1">
-                      {n}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            ))}
+        <div id="neighborhoods" className="mt-20 relative overflow-hidden rounded-[2rem]">
+          {/* Our own job photo, blurred, under a navy overlay */}
+          <img
+            src="/work/porch-exterior.jpg"
+            alt=""
+            aria-hidden
+            className="absolute inset-0 w-full h-full object-cover scale-110 blur-md"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-ink/55" aria-hidden />
+          <div className="relative px-6 sm:px-10 py-14">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold max-w-3xl leading-tight text-white">
+              All of Hampton Roads. Both sides of the water.
+            </h2>
+            <div className="grid lg:grid-cols-3 gap-5 mt-10">
+              {areas.map((a) => (
+                <article key={a.city} className="rounded-3xl bg-white/95 backdrop-blur p-7 shadow-xl shadow-ink/30">
+                  <h3 className="font-display text-2xl font-semibold text-ink">{a.city}</h3>
+                  <p className="mt-3 text-sm text-ink leading-relaxed">{a.blurb}</p>
+                  <div className="mt-5 flex flex-wrap gap-1.5">
+                    {a.neighborhoods.map((n) => (
+                      <span key={n} className="text-[11px] rounded-full bg-brand-soft text-brand-dark px-2.5 py-1">
+                        {n}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </div>
