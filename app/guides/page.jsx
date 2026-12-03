@@ -79,7 +79,7 @@ export default function GuidesPage() {
               </ul>
               <div className="mt-6 flex flex-wrap items-center gap-4">
                 <BuyButton g={g} />
-                {g.regular ? (
+                {g.regular && g.regular > g.price ? (
                   <span className="text-sm text-ink/60">
                     Launch price until {LAUNCH_ENDS}. Regular ${g.regular}.
                   </span>
