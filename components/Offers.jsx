@@ -15,7 +15,7 @@ const offers = [
     tag: 'For Sellers',
     title: 'Pre-Listing Paint Refresh',
     blurb:
-      "Days-on-market is real money. A complete repaint scoped for homes going on the market — we've prepped listings across Hampton Roads and we know what buyers notice and what listing photos reward. Scoped in 48 hours, on the wall in a week."
+      "Days-on-market is real money. A complete repaint scoped for homes going on the market — we've prepped listings across Hampton Roads and we know what buyers notice and what listing photos reward. Scoped in 48 hours, on the wall in a week. 1-year buyer warranty available on request."
   },
   {
     tag: 'Residential',

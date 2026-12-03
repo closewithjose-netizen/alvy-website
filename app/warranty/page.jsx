@@ -7,7 +7,7 @@ const SITE_URL = 'https://www.alvarezpainters.com';
 export const metadata = {
   title: '2-Year Workmanship Warranty and On-Time Guarantee | Alvarez Painters',
   description:
-    'The full terms of the Alvarez Painters 2-year workmanship warranty and on-time guarantee: what is covered, what is not, how to file a claim, and how it transfers when you sell.',
+    'The full terms of the Alvarez Painters 2-year workmanship warranty and on-time guarantee: what is covered, what is not, how to file a claim, and the 1-year buyer warranty for homes painted to sell.',
   alternates: { canonical: `${SITE_URL}/warranty` }
 };
 
@@ -68,7 +68,7 @@ export default function WarrantyPage() {
           </div>
         </div>
         <div>
-          <h2 className="font-display text-2xl font-semibold">If you sell</h2>
+          <h2 className="font-display text-2xl font-semibold">Who it covers</h2>
           <p className="mt-4 text-ink/80 leading-relaxed">{warranty.transfer}</p>
           <p className="mt-4 text-sm text-ink/60 leading-relaxed">{warranty.paintNote}</p>
         </div>
@@ -79,7 +79,17 @@ export default function WarrantyPage() {
         </div>
       </section>
 
-      <section className="container-page pb-14 text-xs text-ink/50 max-w-3xl">
+      <section id="buyer-warranty" className="bg-sage-soft py-14">
+        <div className="container-page max-w-3xl">
+          <span className="pill">For sellers and agents</span>
+          <h2 className="font-display text-3xl font-semibold mt-4">{warranty.buyerWarranty.title}</h2>
+          <ol className="mt-6 space-y-3 list-decimal pl-5 text-ink/80">
+            {warranty.buyerWarranty.terms.map((t) => <li key={t}>{t}</li>)}
+          </ol>
+        </div>
+      </section>
+
+      <section className="container-page py-14 text-xs text-ink/50 max-w-3xl">
         The warranty starts on the day of the final walkthrough and applies to the work in the signed scope.
         It is given by Alvy Color Changes LLC, doing business as Alvarez Painters, and is in addition to any
         rights you have under Virginia law.

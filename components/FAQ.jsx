@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'What is the pre-listing paint refresh?',
-    a: 'A complete interior or exterior repaint scoped specifically for homes going on the market. We have prepped listings across Hampton Roads — we know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week.'
+    a: 'A complete interior or exterior repaint scoped specifically for homes going on the market. We have prepped listings across Hampton Roads — we know what buyers notice and what listing photos need. Scoped in 48 hours, on the wall in a week. If the home goes on the market within 30 days of our walkthrough, the seller or agent can request a 1-year workmanship warranty for the buyer.'
   },
   {
     q: 'Should I stain or paint my cabinets and trim?',
