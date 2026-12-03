@@ -1,121 +1,62 @@
-const offers = [
-  {
-    tag: 'Featured — Commercial',
-    title: 'Commercial Interior Painting',
-    blurb:
-      'Offices, restaurants, retail, medical and dental spaces. We spec the right product for the environment — antimicrobial coatings for medical, high-durability finishes for high traffic — and we work around your business hours so you never close for paint.',
-    tiers: [
-      'Offices and professional spaces — scheduled around your team, zero disruption',
-      'Restaurants and retail — night and weekend work, open on time every morning',
-      'Medical and dental — spec-grade antimicrobial systems, documented product selection',
-      'Multi-location programs — one vendor, consistent results across every site'
-    ]
-  },
-  {
-    tag: 'For Sellers',
-    title: 'Pre-Listing Paint Refresh',
-    blurb:
-      "Days-on-market is real money. A complete repaint scoped for homes going on the market — we've prepped listings across Hampton Roads and we know what buyers notice and what listing photos reward. Scoped in 48 hours, on the wall in a week. 1-year buyer warranty available on request."
-  },
-  {
-    tag: 'Residential',
-    title: 'Full Interior Repaints',
-    blurb:
-      'Full homes only — every room, one continuous standard. One color strategy, real prep, clean lines. The kind of repaint that changes how the whole house feels and lives.'
-  },
-  {
-    tag: 'Residential',
-    title: 'Full Exterior Repaints',
-    blurb:
-      'Complete exterior repaints built for Hampton Roads weather — salt air, storm exposure, and sun. Real prep before any paint goes on, and a 2-year no-peel, no-blister warranty behind it.'
-  },
-  {
-    tag: 'Big Houses',
-    title: 'Large Homes 3,000+ sq ft',
-    blurb:
-      "Estate-scale homes need coordination, not a side hustle. We put multiple painters on the job simultaneously so a 4,000 sq ft repaint doesn't drag on for a month. Detailed scope, daily progress, finished on the date we promised."
-  }
+const featured = {
+  title: 'Commercial interiors',
+  blurb: 'Offices, restaurants, retail, medical and dental. Right product for the space, scheduled around your hours.',
+  chips: ['Offices', 'Restaurants & retail', 'Medical & dental', 'Multi-location']
+};
+
+const tiles = [
+  { n: '02', tag: 'For sellers', title: 'Pre-listing refresh', line: 'Scoped in 48 hours. On the wall in a week.', bg: '#E7EEE4', bar: '#567A5C' },
+  { n: '03', tag: 'Residential', title: 'Full interior repaints', line: 'Every room, one standard. Real prep, clean lines.', bg: '#E6ECF5', bar: '#24518F' },
+  { n: '04', tag: 'Residential', title: 'Full exterior repaints', line: 'Built for salt air and sun. 2-year no-peel warranty.', bg: '#FBF0D9', bar: '#E2A93A' },
+  { n: '05', tag: 'Big houses', title: 'Large homes 3,000+ sq ft', line: 'More painters at once. Done on the date we promise.', bg: '#DDF0EF', bar: '#1F8A8A' }
 ];
 
 export default function Offers() {
   return (
     <section id="offers" className="py-20 sm:py-28 border-t border-ink/5">
       <div className="container-page">
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-10">
           <span className="pill">What we do</span>
           <h2 className="font-display text-3xl sm:text-5xl font-semibold mt-4 leading-tight">
             Full projects. Commercial first. Done on schedule.
           </h2>
         </div>
 
-        {/* Featured commercial card */}
-        <article className="rounded-3xl bg-ink text-cream p-8 sm:p-10 mb-6 shadow-2xl shadow-ink/20 relative overflow-hidden">
-          <div
-            aria-hidden
-            className="absolute -top-32 -right-32 w-96 h-96 rounded-full opacity-30 blur-3xl"
-            style={{ background: 'radial-gradient(closest-side, rgba(180,204,176,0.35), transparent)' }}
-          />
-          <div className="relative">
-            <div className="flex items-center gap-2 text-xs uppercase tracking-wider mb-4">
-              <span className="rounded-full bg-sage text-white px-2.5 py-1">
-                {offers[0].tag}
-              </span>
-              <span className="opacity-60">Our primary focus</span>
+        <div className="grid lg:grid-cols-4 gap-4">
+          <article className="lg:col-span-2 lg:row-span-2 rounded-3xl bg-ink text-cream p-8 sm:p-10 relative overflow-hidden flex flex-col">
+            <div aria-hidden className="absolute -top-24 -right-24 w-80 h-80 rounded-full opacity-40 blur-3xl" style={{ background: 'radial-gradient(closest-side, rgba(180,204,176,0.45), transparent)' }} />
+            <div className="relative flex items-center justify-between">
+              <span className="rounded-full bg-sage text-white text-xs uppercase tracking-wider px-3 py-1">Our main focus</span>
+              <span className="font-display text-5xl text-cream/20 leading-none">01</span>
             </div>
-            <h3 className="font-display text-2xl sm:text-3xl font-semibold leading-snug">
-              {offers[0].title}
-            </h3>
-            <p className="mt-3 text-cream/80 text-base sm:text-lg leading-relaxed max-w-3xl">
-              {offers[0].blurb}
-            </p>
-            <ul className="mt-6 space-y-2">
-              {offers[0].tiers.map((t) => (
-                <li key={t} className="flex items-start gap-3 text-sm text-cream/90">
-                  <span className="text-brand mt-1">→</span>
-                  <span>{t}</span>
-                </li>
+            <h3 className="relative font-display text-3xl sm:text-4xl font-semibold mt-6 leading-tight">{featured.title}</h3>
+            <p className="relative mt-3 text-cream/80 leading-relaxed max-w-md">{featured.blurb}</p>
+            <div className="relative mt-6 flex flex-wrap gap-2">
+              {featured.chips.map((c) => (
+                <span key={c} className="text-xs sm:text-sm bg-white/10 border border-white/15 rounded-full px-3 py-1.5">{c}</span>
               ))}
-            </ul>
-            <p className="mt-6 text-xs text-cream/60">
-              Spec-level product expertise. Owner-supervised. Bilingual. Free estimate within 24 hours.
-            </p>
-            <a
-              href="#estimate"
-              className="inline-flex items-center gap-2 mt-6 text-sm font-medium text-brand hover:text-white transition-colors"
-            >
-              Get a free commercial estimate — Jose answers personally →
+            </div>
+            <a href="#estimate" className="relative mt-auto pt-8 inline-flex items-center gap-2 text-sm font-medium text-accent-mustard hover:text-white transition-colors">
+              Free commercial estimate within 24 hours →
             </a>
-          </div>
-        </article>
+          </article>
 
-        {/* Other 4 offers in 2-col grid */}
-        <div className="grid sm:grid-cols-2 gap-5">
-          {offers.slice(1).map((o) => (
-            <article
-              key={o.title}
-              className="rounded-3xl bg-white border border-ink/5 p-7 hover:border-brand/30 hover:shadow-xl hover:shadow-ink/5 transition-all"
-            >
-              <span className="text-xs uppercase tracking-wider text-brand-dark font-medium">
-                {o.tag}
-              </span>
-              <h3 className="font-display text-xl font-semibold mt-2 leading-snug">
-                {o.title}
-              </h3>
-              <p className="mt-3 text-ink/70 text-sm leading-relaxed">
-                {o.blurb}
-              </p>
+          {tiles.map((t) => (
+            <article key={t.title} className="rounded-3xl p-6 relative overflow-hidden hover:-translate-y-1 transition-transform" style={{ background: t.bg }}>
+              <div className="absolute left-0 top-0 bottom-0 w-1.5" style={{ background: t.bar }} />
+              <div className="flex items-start justify-between">
+                <span className="text-[11px] uppercase tracking-wider font-semibold" style={{ color: t.bar }}>{t.tag}</span>
+                <span className="font-display text-3xl leading-none text-ink/15">{t.n}</span>
+              </div>
+              <h3 className="font-display text-xl font-semibold mt-3 leading-snug text-ink">{t.title}</h3>
+              <p className="mt-2 text-ink/70 text-sm leading-relaxed">{t.line}</p>
             </article>
           ))}
         </div>
 
-        <p className="mt-10 text-center text-sm text-ink/60">
-          Full projects only — no accent walls, single rooms, or touch-ups. Every
-          job starts with a <strong className="text-ink">free estimate</strong> —
-          usually within 24 hours.{' '}
-          <a href="#estimate" className="text-brand underline underline-offset-4 hover:text-brand-dark">
-            Request yours
-          </a>{' '}
-          and Jose follows up personally.
+        <p className="mt-8 text-center text-sm text-ink/60">
+          Full projects only, no single rooms or touch-ups.{' '}
+          <a href="#estimate" className="text-brand underline underline-offset-4 hover:text-brand-dark">Request a free estimate</a>
         </p>
       </div>
     </section>
