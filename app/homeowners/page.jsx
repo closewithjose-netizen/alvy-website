@@ -84,7 +84,7 @@ export default function HomeownersPage() {
                 <Link href={`/guides/${guide.slug}`} className="text-brand font-medium">What's inside →</Link>
               </div>
             </div>
-            <GuideCover guide={guide} className="max-w-xs mx-auto" />
+            <GuideCover guide={guide} className="py-6" />
           </div>
         </section>
       ) : null}

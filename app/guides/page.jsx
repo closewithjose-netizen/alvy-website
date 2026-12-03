@@ -34,7 +34,7 @@ export default function GuidesIndex() {
         {guides.map((g) => {
           const card = (
             <>
-              <GuideCover guide={g} />
+              <GuideCover guide={g} size="sm" className="py-6" />
               <div className="mt-4 text-xs uppercase tracking-wider text-ink/50">{g.edition}</div>
               <div className="font-display text-2xl font-semibold mt-1">{g.name}</div>
               <div className="text-sm text-ink/60 mt-1">For {g.audience.toLowerCase()}</div>

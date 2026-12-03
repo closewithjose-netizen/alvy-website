@@ -1,9 +1,11 @@
 import PaintCan from './PaintCan';
+import GuideBook from './GuideBook';
 
 const items = [
   {
     href: '/guides/hue-roads-pro',
-    img: '/guides/img/pro-mockup.png',
+    cover: '/guides/img/pro-cover.jpg',
+    inside: '/guides/img/pro-inside.jpg',
     kicker: 'For painters',
     name: 'Hue Roads Pro',
     line: '12 colors spec\'d on real jobs, plus a bonus: estimate faster with AI.',
@@ -11,7 +13,8 @@ const items = [
   },
   {
     href: '/guides/hue-roads-designer',
-    img: '/guides/img/designer-mockup.png',
+    cover: '/guides/img/designer-cover.jpg',
+    inside: '/guides/img/designer-inside.jpg',
     kicker: 'For homeowners',
     name: 'The 2027 Color Guide',
     line: 'The colors worth living with, shown in real Hampton Roads homes.',
@@ -32,7 +35,7 @@ export default function GuidesPromo() {
           {items.map((g) => (
             <a key={g.href} href={g.href} className="group bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl p-6 transition-colors flex flex-col">
               <div className="relative">
-                <img src={g.img} alt={`${g.name} guide`} className="w-full group-hover:-translate-y-1 transition-transform" loading="lazy" />
+                <GuideBook cover={g.cover} inside={g.inside} alt={`${g.name} guide`} className="py-8" />
               </div>
               <div className="mt-4 flex items-center gap-3">
                 <span className="text-[11px] uppercase tracking-[0.2em] text-cream/60">{g.kicker}</span>

@@ -1,3 +1,4 @@
+import GuideBook from './GuideBook';
 import { promise, promiseLines } from '../lib/guides';
 
 export function BuyButton({ guide, className = 'btn-primary' }) {
@@ -15,7 +16,32 @@ export function BuyButton({ guide, className = 'btn-primary' }) {
   );
 }
 
-export function GuideCover({ guide, className = '' }) {
+// A few cropped page tops shown like photos of a sheet on a desk.
+export function PeekStrip({ guide }) {
+  if (!guide.peeks || !guide.peeks.length) return null;
+  return (
+    <section className="container-page py-14">
+      <div className="text-xs uppercase tracking-[0.22em] text-ink/50 font-semibold">A peek inside</div>
+      <div className="mt-5 grid sm:grid-cols-3 gap-5">
+        {guide.peeks.map((p, i) => (
+          <figure key={p.src} className="select-none">
+            <div className="sheet-shot aspect-[4/3] rounded-lg">
+              <img src={p.src} alt={`${guide.name}: ${p.label}`} draggable={false} style={{ transform: `rotate(${[-5, 3, -2][i % 3]}deg)` }} />
+            </div>
+            <figcaption className="mt-3 font-pro uppercase tracking-wide font-bold text-ink">{p.label}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function GuideCover({ guide, className = '', size = 'md', autoOpen = false }) {
+  if (guide.cover && guide.insidePage) {
+    return (
+      <GuideBook cover={guide.cover} inside={guide.insidePage} alt={`${guide.name}, ${guide.edition}`} className={className} size={size} autoOpen={autoOpen} />
+    );
+  }
   if (guide.cover) {
     return (
       <img

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import SiteHeader from '../../../components/SiteHeader';
 import Footer from '../../../components/Footer';
-import { BuyButton, GuideCover, PromiseBlock, Walkthrough } from '../../../components/GuideBits';
+import { BuyButton, GuideCover, PeekStrip, PromiseBlock, Walkthrough } from '../../../components/GuideBits';
 import { guides, getGuide } from '../../../lib/guides';
 
 const SITE_URL = 'https://www.alvarezpainters.com';
@@ -79,9 +79,10 @@ export default function GuidePage({ params }) {
             <span className="text-sm text-ink/50">Instant download · Walkthrough video included</span>
           </div>
         </div>
-        <GuideCover guide={g} className="max-w-sm mx-auto" />
+        <GuideCover guide={g} autoOpen className="py-8 lg:justify-end lg:pr-4" />
       </section>
 
+      <PeekStrip guide={g} />
       <Walkthrough guide={g} />
       <PromiseBlock />
 
