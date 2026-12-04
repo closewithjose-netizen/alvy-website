@@ -56,17 +56,6 @@ export default function HomeownersPage() {
         </div>
       </section>
 
-      <section className="container-page pt-10 pb-16 grid md:grid-cols-3 gap-5">
-        {paths.map((p, i) => (
-          <Link key={p.href} href={p.href} className="group rounded-3xl bg-white border border-ink/10 p-7 hover:shadow-xl transition">
-            <div className="font-pro text-5xl font-extrabold text-sage leading-none">{String(i + 1).padStart(2, '0')}</div>
-            <h2 className="font-display text-2xl font-semibold mt-4">{p.title}</h2>
-            <p className="mt-2 text-ink">{p.body}</p>
-            <div className="mt-5 text-brand font-medium group-hover:text-brand-dark">{p.cta} →</div>
-          </Link>
-        ))}
-      </section>
-
       {guide ? (
         <section className="bg-white py-16">
           <div className="container-page grid lg:grid-cols-[1fr_360px] gap-12 items-center">
@@ -88,6 +77,17 @@ export default function HomeownersPage() {
           </div>
         </section>
       ) : null}
+
+      <section className="container-page py-16 grid md:grid-cols-3 gap-5">
+        {paths.map((p, i) => (
+          <Link key={p.href} href={p.href} className="group rounded-3xl bg-white border border-ink/10 p-7 hover:shadow-xl transition">
+            <div className="font-pro text-5xl font-extrabold text-sage leading-none">{String(i + 1).padStart(2, '0')}</div>
+            <h2 className="font-display text-2xl font-semibold mt-4">{p.title}</h2>
+            <p className="mt-2 text-ink">{p.body}</p>
+            <div className="mt-5 text-brand font-medium group-hover:text-brand-dark">{p.cta} →</div>
+          </Link>
+        ))}
+      </section>
 
       <section id="estimate" className="bg-sage-soft py-16">
         <div className="container-page grid lg:grid-cols-2 gap-12 items-start">
