@@ -9,7 +9,7 @@ export const metadata = {
 const BASE = '/guides/files-662b18345290a6ac';
 const PRODUCTS = {
   designer: [{ label: 'The 2027 Color Guide (Designer Edition)', file: 'Hue-Roads-Color-Guide-2027.pdf' }],
-  townhome: [{ label: 'Townhome & Rental Color Guide', file: 'Hue-Roads-Townhome-Color-Guide.pdf' }],
+  property: [{ label: 'Hue Roads Property Edition', file: 'Hue-Roads-Property-Edition.pdf' }],
   pro: [
     { label: 'Hue Roads Pro (English)', file: 'Hue-Roads-Pro-Edition.pdf' },
     { label: 'Edición Pro (Español)', file: 'Hue-Roads-Edicion-Pro-Espanol.pdf' }

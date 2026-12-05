@@ -62,6 +62,9 @@ export default function GuidePage({ params }) {
           <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-4 leading-tight">{g.name}</h1>
           <div className="text-sm text-ink/60 mt-2">{g.edition} · {g.language} · PDF</div>
           <p className="mt-6 text-lg text-ink/80 leading-relaxed max-w-xl">{g.pitch}</p>
+          {g.coBrand ? (
+            <p className="mt-4 max-w-xl border-l-4 border-sage bg-white px-4 py-3 text-sm text-ink/80 leading-relaxed">{g.coBrand}</p>
+          ) : null}
 
           {g.forWho.length ? (
             <ul className="mt-6 space-y-2">
