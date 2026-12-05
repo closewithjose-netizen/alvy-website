@@ -51,7 +51,7 @@ export default function ProsPage() {
           </div>
           {pro ? (
             <a href="#pro-guide" className="block relative">
-              <img src="/guides/img/pro-mockup.png" alt={`${pro.name} field guide cover`} className="w-full max-w-lg mx-auto drop-shadow-2xl" />
+              <GuideCover guide={pro} autoOpen className="py-10 lg:justify-end lg:pr-6" />
             </a>
           ) : null}
         </div>

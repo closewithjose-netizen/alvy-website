@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import SiteHeader from '../../../components/SiteHeader';
 import Footer from '../../../components/Footer';
-import { BuyButton, GuideCover, PromiseBlock, Walkthrough } from '../../../components/GuideBits';
+import { BuyButton, GuideCover, PeekStrip, PromiseBlock, Walkthrough } from '../../../components/GuideBits';
 import { guides, getGuide } from '../../../lib/guides';
 
 const SITE_URL = 'https://www.alvarezpainters.com';
@@ -62,6 +62,9 @@ export default function GuidePage({ params }) {
           <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-4 leading-tight">{g.name}</h1>
           <div className="text-sm text-ink/60 mt-2">{g.edition} · {g.language} · PDF</div>
           <p className="mt-6 text-lg text-ink/80 leading-relaxed max-w-xl">{g.pitch}</p>
+          {g.coBrand ? (
+            <p className="mt-4 max-w-xl border-l-4 border-sage bg-white px-4 py-3 text-sm text-ink/80 leading-relaxed">{g.coBrand}</p>
+          ) : null}
 
           {g.forWho.length ? (
             <ul className="mt-6 space-y-2">
@@ -79,9 +82,10 @@ export default function GuidePage({ params }) {
             <span className="text-sm text-ink/50">Instant download · Walkthrough video included</span>
           </div>
         </div>
-        <GuideCover guide={g} className="max-w-sm mx-auto" />
+        <GuideCover guide={g} autoOpen className="py-8 lg:justify-end lg:pr-4" />
       </section>
 
+      <PeekStrip guide={g} />
       <Walkthrough guide={g} />
       <PromiseBlock />
 
